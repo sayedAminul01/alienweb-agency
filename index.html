@@ -1,583 +1,413 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AlienWeb — Websites for clinics, tour operators & small businesses | Live in one week</title>
-<meta name="description" content="I build working business websites with WhatsApp booking and enquiry forms. Clinics, tour operators, food brands, local businesses. ₹15,000, live in one week. See real sites I've built.">
-<meta property="og:title" content="AlienWeb — Websites that actually bring enquiries">
-<meta property="og:description" content="Tour packages, booking forms, WhatsApp orders. Live in one week from ₹8,000. See real client sites.">
+<title>AlienWeb — Business Websites with WhatsApp Booking, Live in 7 Days</title>
+<meta name="description" content="Websites for clinics, tour operators, food brands and local businesses, with booking and order forms that send every enquiry to your WhatsApp. Fixed price from ₹8,000, live in about a week.">
+<link rel="canonical" href="https://agency.alienweb.in/">
+<meta name="theme-color" content="#0b0f1f">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <meta property="og:type" content="website">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<meta property="og:site_name" content="AlienWeb">
+<meta property="og:url" content="https://agency.alienweb.in/">
+<meta property="og:title" content="AlienWeb — Business websites that send enquiries to your WhatsApp">
+<meta property="og:description" content="Real websites for clinics, tour operators and small businesses. Fixed price from ₹8,000, live in about a week.">
+<meta property="og:image" content="https://agency.alienweb.in/assets/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
-
+<link rel="preload" as="image" href="/assets/work/7sisters-desk.webp" type="image/webp">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","@id":"https://agency.alienweb.in/#agency","name":"AlienWeb","url":"https://agency.alienweb.in/","logo":"https://agency.alienweb.in/assets/icon-512.png","image":"https://agency.alienweb.in/assets/og.jpg",
+ "description":"Business websites with WhatsApp booking and enquiry forms for clinics, tour operators, food brands and local businesses in India.",
+ "telephone":"+91-93654-89154","email":"hello@alienweb.in","priceRange":"₹8,000 – ₹15,000","areaServed":{"@type":"Country","name":"India"},
+ "founder":{"@type":"Person","name":"Sayed Aminul"},"sameAs":["https://alienweb.in/"],
+ "makesOffer":[{"@type":"Offer","name":"One-page website","price":"8000","priceCurrency":"INR"},{"@type":"Offer","name":"Full business website","price":"15000","priceCurrency":"INR"}]}
+</script>
 <style>
-  :root{
-    --void:#160F1E;
-    --void-2:#1F1629;
-    --paper:#F6F3F8;
-    --paper-2:#EAE4EF;
-    --ink:#241C2E;
-    --ink-soft:#6B6178;
-    --mag:#E01E63;
-    --mag-dk:#B81450;
-    --lilac:#C6BAD8;
-    --line:#DDD5E4;
-    --line-dk:rgba(198,186,216,.2);
-
-    --display:"Bricolage Grotesque",system-ui,sans-serif;
-    --body:"Inter Tight",system-ui,-apple-system,"Segoe UI",sans-serif;
-
-    --pad:clamp(20px,5vw,64px);
-  }
-
-  *{box-sizing:border-box;}
-  html{scroll-behavior:smooth;}
-  body{
-    margin:0;background:var(--paper);color:var(--ink);
-    font-family:var(--body);font-size:16.5px;line-height:1.6;
-    -webkit-font-smoothing:antialiased;
-  }
-  img{max-width:100%;display:block;}
-
-  .wrap{max-width:1140px;margin:0 auto;padding-left:var(--pad);padding-right:var(--pad);}
-
-  h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.04;letter-spacing:-.025em;margin:0;}
-  h1{font-size:clamp(36px,6.2vw,68px);}
-  h2{font-size:clamp(28px,4.2vw,46px);}
-  h3{font-size:clamp(18px,2.2vw,22px);letter-spacing:-.015em;}
-
-  .eyebrow{
-    font-family:var(--body);font-size:11.5px;font-weight:700;
-    letter-spacing:.18em;text-transform:uppercase;color:var(--mag);margin:0 0 16px;
-  }
-  .dark .eyebrow{color:#FF6B9D;}
-
-  .btn{
-    display:inline-flex;align-items:center;justify-content:center;gap:9px;
-    padding:15px 28px;border-radius:8px;
-    font-family:var(--body);font-weight:600;font-size:15px;
-    text-decoration:none;border:1.5px solid transparent;cursor:pointer;
-    transition:transform .15s ease,background .15s ease,box-shadow .15s ease;
-  }
-  .btn:hover{transform:translateY(-2px);}
-  .btn:focus-visible{outline:3px solid var(--mag);outline-offset:3px;}
-  .btn-mag{background:var(--mag);color:#fff;box-shadow:0 6px 20px rgba(224,30,99,.28);}
-  .btn-mag:hover{background:var(--mag-dk);}
-  .btn-line{background:transparent;color:var(--ink);border-color:var(--line);}
-  .btn-line:hover{border-color:var(--ink);}
-  .btn-light{background:rgba(255,255,255,.09);color:var(--paper);border-color:rgba(198,186,216,.28);}
-  .btn-light:hover{background:rgba(255,255,255,.16);}
-
-  /* ---------- header ---------- */
-  header{position:sticky;top:0;z-index:40;background:rgba(246,243,248,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);}
-  .bar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 0;}
-  .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);}
-  .logo-mark{width:34px;height:34px;border-radius:9px;background:var(--void);display:grid;place-items:center;color:var(--mag);font-family:var(--display);font-size:17px;font-weight:700;flex:none;}
-  .logo-txt{font-family:var(--display);font-weight:700;font-size:18px;letter-spacing:-.02em;}
-  nav{display:none;gap:26px;font-size:14.5px;}
-  nav a{color:var(--ink-soft);text-decoration:none;}
-  nav a:hover{color:var(--mag);}
-  .bar .btn{padding:10px 18px;font-size:14px;}
-  @media(min-width:920px){ nav{display:flex;} }
-
-  /* ---------- hero ---------- */
-  .hero{padding:clamp(44px,7vw,88px) 0 clamp(38px,5vw,62px);}
-  .hero h1{max-width:16ch;}
-  .hero h1 mark{background:none;color:var(--mag);}
-  .hero .lede{font-size:clamp(17px,1.9vw,20px);color:var(--ink-soft);max-width:50ch;margin:26px 0 32px;}
-  .hero-cta{display:flex;flex-wrap:wrap;gap:12px;}
-  .hero-note{margin:22px 0 0;font-size:14px;color:var(--ink-soft);}
-
-  .marks{
-    display:grid;grid-template-columns:repeat(2,1fr);gap:1px;
-    background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;
-    margin-top:clamp(38px,5vw,58px);
-  }
-  @media(min-width:760px){ .marks{grid-template-columns:repeat(4,1fr);} }
-  .mark{background:var(--paper);padding:22px 18px;}
-  .mark b{display:block;font-family:var(--display);font-size:clamp(24px,3.4vw,34px);line-height:1;letter-spacing:-.03em;}
-  .mark span{font-size:12px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-soft);}
-
-  section{padding:clamp(52px,7vw,92px) 0;}
-  .sec-head{max-width:54ch;margin-bottom:42px;}
-  .sec-head p{color:var(--ink-soft);margin:18px 0 0;}
-  .dark{background:var(--void);color:var(--paper);}
-  .dark h2,.dark h3{color:#fff;}
-  .dark .sec-head p,.dark p{color:rgba(246,243,248,.68);}
-
-  /* ---------- SIGNATURE: work shown inside browser frames, tagged by what it DOES ---------- */
-  .work{display:grid;gap:clamp(26px,4vw,38px);}
-  @media(min-width:880px){ .work{grid-template-columns:1fr 1fr;} }
-
-  .card{
-    background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;
-    display:flex;flex-direction:column;
-    transition:transform .18s ease,box-shadow .18s ease;
-  }
-  .card:hover{transform:translateY(-3px);box-shadow:0 14px 40px rgba(36,28,46,.1);}
-
-  .frame{background:var(--void-2);padding:11px 11px 0;}
-  .chrome{display:flex;align-items:center;gap:8px;padding:0 3px 10px;}
-  .dot{width:9px;height:9px;border-radius:50%;background:rgba(198,186,216,.3);flex:none;}
-  .url{
-    flex:1;background:rgba(0,0,0,.3);border-radius:6px;
-    padding:5px 11px;font-size:11.5px;color:var(--lilac);
-    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
-    font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
-  }
-  /* SHOT: replace .frame-body div with <img src="..."> — same slot, same size */
-  .frame-body{
-    aspect-ratio:16/10;display:grid;place-items:center;text-align:center;padding:20px;
-    border-radius:8px 8px 0 0;
-  }
-  .frame-body em{
-    font-family:var(--display);font-style:normal;font-weight:700;
-    font-size:clamp(19px,2.6vw,26px);letter-spacing:-.02em;line-height:1.15;
-    color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.3);
-  }
-  .fb-1{background:linear-gradient(135deg,#1B5E4A 0%,#2E8B6B 55%,#7CC5A3 100%);}
-  .fb-2{background:linear-gradient(135deg,#8C1D18 0%,#C0392B 50%,#E8834A 100%);}
-  .fb-3{background:linear-gradient(135deg,#0F3057 0%,#2E6CA4 55%,#63B3E8 100%);}
-  .fb-4{background:linear-gradient(135deg,#2B1B4D 0%,#5B3FA8 55%,#A28BE0 100%);}
-  .fb-5{background:linear-gradient(135deg,#3A2E14 0%,#7A6224 55%,#C4A24E 100%);}
-  .fb-6{background:linear-gradient(135deg,#0D3B3E 0%,#17787A 55%,#5FC9C2 100%);}
-
-  .card-body{padding:24px 24px 26px;flex:1;display:flex;flex-direction:column;}
-  .card .meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:11.5px;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--ink-soft);margin:0 0 12px;}
-  .pill{background:var(--mag);color:#fff;padding:3px 9px;border-radius:99px;letter-spacing:.06em;}
-  .pill.demo{background:var(--void);}
-  .card p.desc{color:var(--ink-soft);font-size:15.5px;margin:12px 0 0;}
-
-  .tags{list-style:none;padding:0;margin:20px 0 22px;display:flex;flex-wrap:wrap;gap:7px;}
-  .tags li{
-    font-size:12.5px;font-weight:500;background:var(--paper-2);
-    padding:6px 11px;border-radius:6px;color:var(--ink);
-  }
-  .card .btn{align-self:flex-start;margin-top:auto;}
-
-  /* ---------- rate card ---------- */
-  .rates{border:1px solid var(--line-dk);border-radius:16px;overflow:hidden;}
-  .rate{
-    display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;
-    padding:20px 24px;border-bottom:1px solid var(--line-dk);
-  }
-  .rate:last-child{border-bottom:0;}
-  .rate .what{font-family:var(--display);font-weight:700;font-size:18px;letter-spacing:-.02em;color:#fff;}
-  .rate .why{flex-basis:100%;font-size:14.5px;color:rgba(246,243,248,.6);}
-  @media(min-width:720px){
-    .rate{flex-wrap:nowrap;gap:24px;}
-    .rate .what{width:230px;flex:none;}
-    .rate .why{flex:1;flex-basis:auto;}
-  }
-  .rate .amt{font-family:var(--display);font-weight:700;font-size:22px;color:var(--mag);white-space:nowrap;margin-left:auto;letter-spacing:-.02em;}
-  .rate.highlight{background:rgba(224,30,99,.09);}
-  .terms{margin-top:24px;font-size:14.5px;color:rgba(246,243,248,.6);}
-
-  /* ---------- process ---------- */
-  .days{display:grid;gap:0;border-top:1px solid var(--line);}
-  .day{display:grid;grid-template-columns:1fr;gap:6px;padding:24px 0;border-bottom:1px solid var(--line);}
-  @media(min-width:820px){ .day{grid-template-columns:120px 240px 1fr;gap:30px;align-items:baseline;} }
-  .day-n{font-family:var(--display);font-weight:700;font-size:15px;letter-spacing:.03em;text-transform:uppercase;color:var(--mag);}
-  .day p{margin:0;color:var(--ink-soft);font-size:15.5px;}
-
-  /* ---------- faq ---------- */
-  details{border-bottom:1px solid var(--line);}
-  .faq{border-top:1px solid var(--line);}
-  summary{list-style:none;cursor:pointer;padding:20px 40px 20px 0;position:relative;font-family:var(--display);font-weight:700;font-size:17.5px;letter-spacing:-.015em;}
-  summary::-webkit-details-marker{display:none;}
-  summary::after{content:"+";position:absolute;right:6px;top:16px;font-family:var(--body);font-size:25px;font-weight:400;color:var(--mag);transition:transform .2s ease;}
-  details[open] summary::after{transform:rotate(45deg);}
-  details p{margin:0 0 22px;color:var(--ink-soft);max-width:66ch;}
-
-  /* ---------- final CTA ---------- */
-  .final{background:var(--mag);color:#fff;text-align:center;}
-  .final h2{max-width:18ch;margin:0 auto;}
-  .final p{color:rgba(255,255,255,.88);max-width:46ch;margin:22px auto 30px;font-size:17.5px;}
-  .final .btn{background:#fff;color:var(--mag);box-shadow:0 8px 26px rgba(0,0,0,.16);}
-  .final .who{margin:34px 0 0;font-size:14.5px;color:rgba(255,255,255,.8);}
-
-  footer{background:var(--void);color:rgba(246,243,248,.5);font-size:13.5px;padding:26px 0 104px;}
-  @media(min-width:760px){ footer{padding-bottom:26px;} }
-  .foot-line{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;}
-
-  .callbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border-top:1px solid var(--line);}
-  .callbar a{background:#fff;text-decoration:none;text-align:center;padding:15px 6px;font-weight:700;font-size:15px;color:var(--ink);}
-  .callbar a.wa{background:var(--mag);color:#fff;}
-  @media(min-width:760px){ .callbar{display:none;} }
-
-  @media (prefers-reduced-motion:reduce){
-    *{animation:none!important;transition:none!important;}
-    html{scroll-behavior:auto;}
-  }
+:root{--ink:#0b0f1f;--ink2:#141a33;--fg:#18162a;--muted:#5d5a73;--line:#e7e5f0;--bg:#f7f6fb;--card:#fff;--violet:#7c3aed;--violet2:#a78bfa;--orange:#f59e0b;--wa:#22c55e;--wa2:#16a34a;--r:18px;
+  --sh:0 1px 2px rgba(16,12,40,.06),0 12px 32px -14px rgba(16,12,40,.18);--head:'Bricolage Grotesque',system-ui,sans-serif;--body:'Inter Tight',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;font:17px/1.6 var(--body);color:var(--fg);background:var(--bg);-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}a{color:var(--violet)}
+h1,h2,h3{font-family:var(--head);line-height:1.12;letter-spacing:-.02em;margin:0}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:14px;font:700 16px var(--body);text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .15s,box-shadow .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}.btn svg{width:20px;height:20px;flex:none}
+.btn-wa{background:var(--wa);color:#04210f;box-shadow:0 10px 26px -10px rgba(34,197,94,.7)}.btn-wa:hover{background:#2bd667}
+.btn-ghost{background:rgba(255,255,255,.06);color:#fff;border-color:rgba(255,255,255,.22)}.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.btn-dark{background:var(--ink);color:#fff}.btn-line{background:#fff;color:var(--fg);border-color:var(--line)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--violet)}
+.eyebrow::before{content:"";width:18px;height:2px;background:currentColor;border-radius:2px}
+/* header */
+.hdr{position:sticky;top:0;z-index:50;background:rgba(11,15,31,.86);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid rgba(255,255,255,.07)}
+.hdr .wrap{display:flex;align-items:center;gap:20px;height:68px}
+.logo img{height:40px;width:auto}
+.nav{display:flex;gap:4px;margin-left:auto}.nav a{color:#d6d3ea;text-decoration:none;font-weight:600;font-size:15px;padding:8px 12px;border-radius:10px}.nav a:hover{color:#fff;background:rgba(255,255,255,.07)}
+.hdr .btn{min-height:42px;padding:0 16px;font-size:15px}
+.menu-btn{display:none;margin-left:auto;width:44px;height:44px;border-radius:12px;border:1px solid rgba(255,255,255,.2);background:none;color:#fff}
+@media (max-width:900px){.nav{position:fixed;inset:68px 0 auto 0;flex-direction:column;padding:12px 20px 20px;background:var(--ink);border-bottom:1px solid rgba(255,255,255,.08);display:none}.nav.open{display:flex}.nav a{font-size:17px;padding:12px}.menu-btn{display:grid;place-items:center}.hdr .btn{display:none}}
+/* hero */
+.hero{position:relative;overflow:hidden;color:#fff;background:radial-gradient(70% 70% at 85% 10%,rgba(124,58,237,.45),transparent 60%),radial-gradient(50% 60% at 0% 100%,rgba(245,158,11,.14),transparent 60%),var(--ink);padding:64px 0 90px}
+.hero .wrap{display:grid;gap:48px;align-items:center}
+@media (min-width:980px){.hero .wrap{grid-template-columns:1.05fr 1fr}}
+.hero .eyebrow{color:#c4b5fd}
+.hero h1{font-size:clamp(36px,5.6vw,62px);margin:16px 0 18px}.hero h1 em{font-style:normal;background:linear-gradient(90deg,#4ade80,#22d3ee);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-size:clamp(17px,2vw,19px);color:#c9c6df;max-width:600px;margin:0 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.ticks{display:flex;flex-wrap:wrap;gap:10px 22px;list-style:none;padding:0;margin:26px 0 0;color:#cfcce4;font-size:15px}
+.ticks li{display:flex;align-items:center;gap:8px}.ticks svg{width:18px;height:18px;color:#4ade80;flex:none}
+.show{position:relative;min-height:340px}
+.browser{position:relative;border-radius:14px;overflow:hidden;background:#1b1f35;box-shadow:0 40px 80px -30px rgba(0,0,0,.7),0 0 0 1px rgba(255,255,255,.08)}
+.browser .bar{display:flex;align-items:center;gap:6px;height:30px;padding:0 12px;background:#232842}.browser .bar i{width:10px;height:10px;border-radius:50%;background:#3b405e}
+.browser .bar span{margin-left:10px;flex:1;max-width:260px;height:18px;border-radius:6px;background:#2d3352;color:#a9a6c6;font-size:11px;line-height:18px;padding:0 8px;overflow:hidden;white-space:nowrap}
+.phone{position:absolute;width:36%;max-width:190px;border-radius:26px;padding:7px;background:#12142a;box-shadow:0 30px 60px -20px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.1)}
+.phone img{border-radius:20px;aspect-ratio:360/740;object-fit:cover;object-position:top}
+.hero .phone{right:-6px;bottom:-56px}
+.chip{position:absolute;left:-14px;bottom:24px;display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:14px;background:#fff;color:var(--fg);font-size:14px;font-weight:600;box-shadow:0 16px 40px -14px rgba(0,0,0,.55)}
+.chip b{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--wa);color:#fff}.chip b svg{width:18px;height:18px}.chip small{display:block;font-weight:500;color:var(--muted);font-size:12px}
+@media (max-width:600px){.hero{padding:44px 0 80px}.chip{left:8px;bottom:-20px}.hero .phone{right:6px;bottom:-48px;width:34%}}
+/* stats */
+.stats{position:relative;z-index:2;margin-top:-40px}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);background:var(--card);border-radius:var(--r);box-shadow:var(--sh);border:1px solid var(--line)}
+.stat{padding:22px 18px;text-align:center}.stat+.stat{border-left:1px solid var(--line)}
+.stat b{display:block;font:700 clamp(26px,3.4vw,34px) var(--head);letter-spacing:-.02em}.stat span{color:var(--muted);font-size:14px}
+@media (max-width:700px){.stats .wrap{grid-template-columns:1fr 1fr}.stat:nth-child(3){border-left:0}.stat:nth-child(n+3){border-top:1px solid var(--line)}}
+/* sections */
+section{padding:88px 0}.sec-h{max-width:720px;margin-bottom:40px}.sec-h h2{font-size:clamp(30px,4vw,44px);margin:12px 0 12px}.sec-h p{color:var(--muted);margin:0;font-size:18px}
+.grid{display:grid;gap:18px}.g3{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px;box-shadow:var(--sh)}
+.svc .ic{display:grid;place-items:center;width:50px;height:50px;border-radius:14px;background:linear-gradient(135deg,rgba(124,58,237,.12),rgba(34,211,238,.12));color:var(--violet);margin-bottom:16px}.svc .ic svg{width:26px;height:26px}
+.svc h3{font-size:21px;margin-bottom:8px}.svc p{margin:0;color:var(--muted);font-size:16px}.svc a{font-weight:700;font-size:15px}
+/* work */
+#work{background:#fff;border-block:1px solid var(--line)}
+.work{display:grid;gap:26px}
+.proj{display:grid;gap:26px;align-items:center;padding:26px;border-radius:24px;border:1px solid var(--line);background:linear-gradient(180deg,#fff,#fbfaff)}
+@media (min-width:900px){.proj{grid-template-columns:1.1fr 1fr;padding:34px}.proj:nth-child(even) .pv{order:2}}
+.pv{position:relative;padding-bottom:30px}.pv .phone{right:-8px;bottom:0;width:30%;max-width:150px}
+.tag{display:inline-flex;gap:8px;align-items:center;font-size:13px;font-weight:700;color:var(--muted)}.tag b{padding:3px 10px;border-radius:99px;background:#ede9fe;color:var(--violet);font-size:12px;letter-spacing:.02em}.tag b.own{background:#fff7e6;color:#b45309}
+.proj h3{font-size:clamp(24px,2.6vw,30px);margin:10px 0 10px}.proj p{color:var(--muted);margin:0 0 16px}
+.feats{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0 0 20px}.feats li{padding:6px 12px;border-radius:99px;background:var(--bg);border:1px solid var(--line);font-size:14px;font-weight:600}
+.live{display:inline-flex;align-items:center;gap:8px;font-weight:700;text-decoration:none}.live small{color:var(--muted);font-weight:500}
+.next{display:grid;gap:20px;align-items:center;padding:30px;border-radius:24px;color:#fff;background:radial-gradient(80% 120% at 100% 0%,rgba(124,58,237,.5),transparent 60%),var(--ink)}
+@media (min-width:900px){.next{grid-template-columns:1.4fr 1fr}}
+.next h3{font-size:28px;margin:8px 0 10px}.next p{color:#c9c6df;margin:0}.next .feats li{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.14);color:#fff}
+/* pricing */
+.plans{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));align-items:stretch}
+.plan{position:relative;display:flex;flex-direction:column;padding:30px}.plan.best{border:2px solid var(--violet);box-shadow:0 24px 50px -24px rgba(124,58,237,.5)}
+.plan .badge{position:absolute;top:-13px;left:26px;padding:4px 12px;border-radius:99px;background:var(--violet);color:#fff;font-size:12.5px;font-weight:700}
+.plan h3{font-size:22px}.plan .price{font:700 44px var(--head);letter-spacing:-.03em;margin:12px 0 4px}.plan .price small{font:500 15px var(--body);color:var(--muted)}
+.plan p{color:var(--muted);margin:0 0 16px}.plan ul{list-style:none;padding:0;margin:0 0 24px;display:grid;gap:9px;flex:1}
+.plan li{display:flex;gap:10px;font-size:15.5px}.plan li svg{width:18px;height:18px;color:var(--wa2);flex:none;margin-top:3px}
+.addons{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:18px}
+.addon{display:flex;justify-content:space-between;gap:14px;align-items:flex-start;padding:18px 20px}.addon b{font-size:16px}.addon span{display:block;color:var(--muted);font-size:14px;margin-top:2px}.addon strong{font:700 22px var(--head);white-space:nowrap}
+.note{margin:22px 0 0;padding:16px 20px;border-radius:14px;background:#ecfdf3;border:1px solid #bbf7d0;color:#14532d;font-size:15.5px}
+/* process */
+#process{background:#fff;border-block:1px solid var(--line)}
+.steps{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));counter-reset:s}
+.step{position:relative;padding:24px 22px}.step .day{font-size:13px;font-weight:700;color:var(--violet);text-transform:uppercase;letter-spacing:.06em}
+.step h3{font-size:19px;margin:8px 0 8px}.step p{margin:0;color:var(--muted);font-size:15.5px}
+/* promises */
+.prom{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.prom>div{display:flex;gap:14px;padding:22px}.prom svg{width:26px;height:26px;color:var(--violet);flex:none}.prom b{display:block;margin-bottom:2px}.prom span{color:var(--muted);font-size:15.5px}
+/* faq */
+.faq{display:grid;gap:12px;max-width:860px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:0 22px}
+.faq summary{cursor:pointer;list-style:none;padding:20px 30px 20px 0;font-weight:700;font-size:17.5px;position:relative}.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:0;top:16px;font-size:24px;color:var(--violet);transition:transform .2s}.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{margin:0 0 20px;color:var(--muted)}
+/* contact */
+.contact{color:#fff;background:radial-gradient(60% 80% at 100% 0%,rgba(124,58,237,.45),transparent 60%),var(--ink)}
+.contact .wrap{display:grid;gap:34px}
+@media (min-width:960px){.contact .wrap{grid-template-columns:1fr 1.05fr;align-items:start}}
+.contact .sec-h p{color:#c9c6df}.contact .eyebrow{color:#c4b5fd}
+.ways{display:grid;gap:12px;margin-top:26px}
+.way{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:16px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:#fff;text-decoration:none}
+.way:hover{background:rgba(255,255,255,.1)}.way svg{width:24px;height:24px;flex:none;color:#4ade80}.way small{display:block;color:#b8b5d2}
+form.card{color:var(--fg);padding:28px}
+form h3{font-size:22px;margin-bottom:4px}form .sub{color:var(--muted);margin:0 0 18px;font-size:15px}
+label{display:grid;gap:6px;font-weight:600;font-size:14.5px;margin-bottom:14px}
+input,select,textarea{font:inherit;font-size:16px;padding:12px 14px;border-radius:12px;border:1px solid #d9d6e6;background:#fff;color:var(--fg);width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--violet);outline-offset:1px;border-color:transparent}
+.two{display:grid;gap:0 14px}@media (min-width:560px){.two{grid-template-columns:1fr 1fr}}
+form .btn{width:100%;margin-top:6px}form .fine{margin:12px 0 0;color:var(--muted);font-size:13.5px;text-align:center}
+/* footer */
+footer{background:#070a16;color:#a9a6c6;padding:44px 0 30px;font-size:15px}
+footer .wrap{display:grid;gap:26px}@media (min-width:800px){footer .wrap{grid-template-columns:1.4fr 1fr 1fr}}
+footer h4{color:#fff;font-size:15px;margin:0 0 10px}footer a{color:#d6d3ea;text-decoration:none}footer a:hover{color:#fff}footer ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+.copy{border-top:1px solid rgba(255,255,255,.08);margin-top:26px;padding-top:18px;font-size:14px}
+.fab{position:fixed;right:18px;bottom:18px;z-index:40;display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:var(--wa);color:#fff;box-shadow:0 12px 30px -8px rgba(22,163,74,.75)}
+.fab svg{width:30px;height:30px}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.btn{transition:none}}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.5 15l-1.4 5 5.2-1.4A9.9 9.9 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3a8.2 8.2 0 1 1 7 3.9Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.6-.3Z"/></symbol>
+ <symbol id="ok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+ <symbol id="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+ <symbol id="i-site" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></symbol>
+ <symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/></symbol>
+ <symbol id="i-cart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></symbol>
+ <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></symbol>
+ <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+ <symbol id="i-calc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 19h8"/></symbol>
+ <symbol id="i-tag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L2 12V2h10l8.6 8.6a2 2 0 0 1 0 2.8z"/><path d="M7 7h.01"/></symbol>
+ <symbol id="i-key" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6M15.5 7.5l3 3L22 7l-3-3"/></symbol>
+ <symbol id="i-camera" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></symbol>
+ <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></symbol>
+ <symbol id="i-coin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9 8h6M9 11h6M13 8c0 4-4 4-4 4l5 5"/></symbol>
+ <symbol id="i-call" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+ <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+ <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+</svg>
 
-<header>
-  <div class="wrap bar">
-    <a class="logo" href="#top">
-      <span class="logo-mark">A</span>
-      <span class="logo-txt">AlienWeb</span>
-    </a>
-    <nav>
-      <a href="#work">Work</a>
-      <a href="#pricing">Pricing</a>
-      <a href="#process">How it works</a>
-      <a href="#faq">Questions</a>
-    </nav>
-    <a class="btn btn-mag" href="https://wa.me/+919365489154?text=Hi,%20I%20saw%20your%20portfolio%20and%20want%20a%20website%20for%20my%20business">Message on WhatsApp</a>
-  </div>
+<header class="hdr">
+ <div class="wrap">
+  <a class="logo" href="#top" aria-label="AlienWeb home"><img src="/assets/logo-white.png" alt="AlienWeb" width="89" height="40"></a>
+  <nav class="nav" id="nav" aria-label="Main">
+   <a href="#work">Work</a><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#process">How it works</a><a href="#faq">Questions</a><a href="#contact">Contact</a>
+  </nav>
+  <a class="btn btn-wa" href="https://wa.me/919365489154?text=Hi%2C%20I%20want%20a%20website%20for%20my%20business" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>WhatsApp</a>
+  <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><svg width="24" height="24"><use href="#i-menu"/></svg></button>
+ </div>
 </header>
 
 <main id="top">
-
-  <!-- HERO -->
-  <div class="hero">
-    <div class="wrap">
-      <p class="eyebrow">Websites for tour operators &amp; small businesses</p>
-      <h1>A website that sends enquiries to your WhatsApp. <mark>Live in one week.</mark></h1>
-      <p class="lede">Not a business card on the internet. A working site with tour packages, booking forms and order flows — where a customer fills in their details and the message lands on your phone, ready to reply.</p>
-      <div class="hero-cta">
-        <a class="btn btn-mag" href="https://wa.me/+919365489154?text=Hi,%20I%20want%20a%20website%20for%20my%20business">Get a quote on WhatsApp</a>
-        <a class="btn btn-line" href="#work">See sites I've built</a>
-      </div>
-      <p class="hero-note">Fixed price, agreed before I start. 50% to begin, 50% when you're happy.</p>
-
-      <div class="marks">
-        <div class="mark"><b>7</b><span>Sites built</span></div>
-        <div class="mark"><b>1 week</b><span>Typical delivery</span></div>
-        <div class="mark"><b>₹8,000</b><span>Starting price</span></div>
-        <div class="mark"><b>2 yrs</b><span>Building sites</span></div>
-      </div>
+ <section class="hero">
+  <div class="wrap">
+   <div>
+    <span class="eyebrow">Websites for small businesses in India</span>
+    <h1>A website that sends enquiries <em>to your WhatsApp</em>. Live in one week.</h1>
+    <p class="lead">Not a business card on the internet. A working site with packages, booking forms and order flows — a customer fills in their details and the message lands on your phone, ready to reply.</p>
+    <div class="cta">
+     <a class="btn btn-wa" href="https://wa.me/919365489154?text=Hi%2C%20I%20saw%20your%20portfolio%20and%20want%20a%20website%20for%20my%20business" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Get a quote on WhatsApp</a>
+     <a class="btn btn-ghost" href="#work">See sites I've built <svg><use href="#arrow"/></svg></a>
     </div>
+    <ul class="ticks">
+     <li><svg><use href="#ok"/></svg>Fixed price, agreed before I start</li>
+     <li><svg><use href="#ok"/></svg>50% to begin, 50% when you're happy</li>
+     <li><svg><use href="#ok"/></svg>The site and domain are yours</li>
+    </ul>
+   </div>
+   <div class="show" aria-hidden="true">
+    <div class="browser"><div class="bar"><i></i><i></i><i></i><span>7sisterstour.com</span></div><img src="/assets/work/7sisters-desk.webp" width="1200" height="750" alt=""></div>
+    <div class="phone"><img src="/assets/work/zane-mob.webp" width="360" height="740" alt=""></div>
+    <div class="chip"><b><svg><use href="#wa"/></svg></b><div>New booking enquiry<small>Arrives on your WhatsApp</small></div></div>
+   </div>
   </div>
+ </section>
 
-  <!-- WORK — organised by what each site DOES, not by how it looks -->
-  <section id="work">
-    <div class="wrap">
-      <div class="sec-head">
-        <p class="eyebrow">Live sites</p>
-        <h2>Real businesses, real booking forms</h2>
-        <p>Open any of these on your phone. Try the enquiry form. That's the part most websites get wrong and the part I care about most.</p>
-      </div>
+ <div class="stats" aria-label="At a glance">
+  <div class="wrap">
+   <div class="stat"><b>7</b><span>Sites built</span></div>
+   <div class="stat"><b>1 week</b><span>Typical delivery</span></div>
+   <div class="stat"><b>₹8,000</b><span>Starting price</span></div>
+   <div class="stat"><b>2 yrs</b><span>Building sites</span></div>
+  </div>
+ </div>
 
-      <div class="work">
+ <section id="services">
+  <div class="wrap">
+   <div class="sec-h reveal"><span class="eyebrow">What I build</span><h2>Everything a small business needs to get found and get enquiries</h2><p>Each site is built around one thing: turning a visitor into a message on your phone.</p></div>
+   <div class="grid g3">
+    <div class="card svc reveal"><div class="ic"><svg><use href="#i-site"/></svg></div><h3>Business websites</h3><p>Home, services or packages, gallery, about and contact — five or six pages, designed for phones first because that is where your customers are.</p></div>
+    <div class="card svc reveal"><div class="ic"><svg><use href="#i-chat"/></svg></div><h3>WhatsApp booking &amp; enquiry forms</h3><p>Customers fill in dates, people, service or prescription details; the message opens on WhatsApp with everything already filled in, ready for you to reply.</p></div>
+    <div class="card svc reveal"><div class="ic"><svg><use href="#i-cart"/></svg></div><h3>Order carts, no payment gateway</h3><p>Customers pick products and pack sizes, the total adds up live, and the order arrives on WhatsApp. You collect by UPI — no gateway fees or paperwork.</p></div>
+    <div class="card svc reveal"><div class="ic"><svg><use href="#i-search"/></svg></div><h3>Google &amp; AI search setup</h3><p>Your Google Business Profile plus the structured data that lets Google and AI assistants read your hours, services and prices, so people searching nearby find you.</p></div>
+    <div class="card svc reveal"><div class="ic"><svg><use href="#i-shield"/></svg></div><h3>Domain, hosting &amp; maintenance</h3><p>Your own .com or .in, connected and secured. Hosting, updates and small edits whenever you need them, so the site never goes out of date.</p></div>
+    <div class="card svc reveal"><div class="ic"><svg><use href="#i-calc"/></svg></div><h3>Calculators &amp; custom tools</h3><p>Price, EMI or quote calculators built into your site, from the team behind 120 free tools on alienweb.in. <a href="https://alienweb.in/custom-calculators">See examples →</a></p></div>
+   </div>
+  </div>
+ </section>
 
-        <article class="card">
-          <div class="frame">
-            <div class="chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">7sisterstour.com</span></div>
-            <!-- SHOT: replace with <img src="shot-7sisters.jpg" alt="7 Sisters Tour website"> -->
-            <div class="frame-body fb-1"><em>7 Sisters Tour<br>Northeast India</em></div>
-          </div>
-          <div class="card-body">
-            <p class="meta"><span class="pill">Client site</span> Tour operator · Assam</p>
-            <h3>Tour packages that book themselves</h3>
-            <p class="desc">Package pages with per-person pricing and inclusions, plus a booking form that captures traveller type, vehicle preference, dates and insurance — then opens WhatsApp with everything already filled in.</p>
-            <ul class="tags">
-              <li>Package pricing pages</li>
-              <li>Multi-step booking form</li>
-              <li>WhatsApp handover</li>
-              <li>Car &amp; room enquiries</li>
-              <li>Gallery &amp; blog</li>
-            </ul>
-            <a class="btn btn-line" href="https://7sisterstour.com" target="_blank" rel="noopener">Open the live site →</a>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="frame">
-            <div class="chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">salmaenterprise.in</span></div>
-            <!-- SHOT: replace with <img src="shot-salma.jpg" alt="Salma Enterprise website"> -->
-            <div class="frame-body fb-2"><em>Salma Enterprise<br>Assam Chilly Powder</em></div>
-          </div>
-          <div class="card-body">
-            <p class="meta"><span class="pill">Client site</span> Food brand · Assam</p>
-            <h3>An order cart without a payment gateway</h3>
-            <p class="desc">Customers pick pack sizes, the total adds up live, and the whole order arrives on WhatsApp ready to confirm. Separate enquiry flow for hotels and restaurants buying in bulk.</p>
-            <ul class="tags">
-              <li>Live order cart</li>
-              <li>Bulk supply form</li>
-              <li>No gateway fees</li>
-              <li>FSSAI &amp; delivery info</li>
-              <li>FAQ section</li>
-            </ul>
-            <a class="btn btn-line" href="https://salmaenterpri.pages.dev" target="_blank" rel="noopener">Open the live site →</a>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="frame">
-            <div class="chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">sabinatours.com</span></div>
-            <!-- SHOT: replace with <img src="shot-sabina.jpg" alt="Sabina Tours website"> -->
-            <div class="frame-body fb-3"><em>Sabina Tours<br>Goa</em></div>
-          </div>
-          <div class="card-body">
-            <p class="meta"><span class="pill">Client site</span> Tour operator · Goa</p>
-            <h3>Six services, one enquiry button</h3>
-            <p class="desc">Hotels, cars, bikes, scuba, water sports and party packages — each with its own enquiry route, all landing in the same WhatsApp inbox so nothing gets missed in season.</p>
-            <ul class="tags">
-              <li>Service grid</li>
-              <li>Contact form</li>
-              <li>WhatsApp chat button</li>
-              <li>Mobile-first</li>
-            </ul>
-            <a class="btn btn-line" href="https://sayedaminul01.github.io/sabinaTours/" target="_blank" rel="noopener">Open the live site →</a>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="frame">
-            <div class="chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">social00.com</span></div>
-            <!-- SHOT: replace with <img src="shot-social00.jpg" alt="social00 tools site"> -->
-            <div class="frame-body fb-4"><em>social00<br>100 free tools</em></div>
-          </div>
-          <div class="card-body">
-            <p class="meta"><span class="pill demo">My own product</span> Web app</p>
-            <h3>A hundred working tools in one app</h3>
-            <p class="desc">Built and shipped by me: search, category filtering, and a hundred generators running in the browser. Proof I can build the interactive parts, not only pages.</p>
-            <ul class="tags">
-              <li>JavaScript app</li>
-              <li>Live search &amp; filters</li>
-              <li>SEO structured</li>
-              <li>Runs entirely client-side</li>
-            </ul>
-            <a class="btn btn-line" href="https://social00.com" target="_blank" rel="noopener">Open the live site →</a>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="frame">
-            <div class="chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">zanemedicos.alienweb.in</span></div>
-            <!-- SHOT: replace with <img src="shot-zanemedicos.jpg" alt="Zane Medicos & Dental Clinic website"> -->
-            <div class="frame-body fb-6"><em>Zane Medicos<br>&amp; Dental Clinic</em></div>
-          </div>
-          <div class="card-body">
-            <p class="meta"><span class="pill">Client site</span> Clinic · Kayakuchi, Barpeta</p>
-            <h3>Three services, one clinic, one booking flow</h3>
-            <p class="desc">Dental treatment, psychiatry and de-addiction care, plus two-hour door-to-door medicine delivery — each explained in plain language with its own route to a WhatsApp appointment. Patients send a prescription photo and get a confirmation back.</p>
-            <ul class="tags">
-              <li>Treatment listings</li>
-              <li>Doctor profile</li>
-              <li>Prescription upload flow</li>
-              <li>WhatsApp appointments</li>
-              <li>Local SEO setup</li>
-            </ul>
-            <a class="btn btn-line" href="https://zanemedicos.alienweb.in" target="_blank" rel="noopener">Open the live site →</a>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="frame">
-            <div class="chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">computer.alienweb.in</span></div>
-            <!-- SHOT: replace with <img src="shot-alienweb.jpg" alt="AlienWeb learning site"> -->
-            <div class="frame-body fb-5"><em>AlienWeb<br>Computer courses</em></div>
-          </div>
-          <div class="card-body">
-            <p class="meta"><span class="pill demo">My own product</span> Education</p>
-            <h3>Course listings and a blog engine</h3>
-            <p class="desc">A learning site for computer courses and vocational training, with a blog system behind it. The same structure works for any coaching centre or training institute.</p>
-            <ul class="tags">
-              <li>Course pages</li>
-              <li>Blog system</li>
-              <li>Enquiry forms</li>
-              <li>Multi-page site</li>
-            </ul>
-            <a class="btn btn-line" href="https://computer.alienweb.in" target="_blank" rel="noopener">Open the live site →</a>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="frame">
-            <div class="chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">yourbusiness.com — could be yours</span></div>
-            <div class="frame-body" style="background:linear-gradient(135deg,#160F1E 0%,#3A2247 55%,#E01E63 100%)"><em>Your business<br>next week</em></div>
-          </div>
-          <div class="card-body">
-            <p class="meta"><span class="pill">Available now</span> One slot per week</p>
-            <h3>Gyms, interiors, restaurants — ready to adapt</h3>
-            <p class="desc">The clinic, tour and food-brand builds above already cover a lot of ground, and I keep finished starting points for other trades too — a gym with a class timetable, an interior studio, a restaurant menu. If your business is one of those, we start from something already working instead of a blank page.</p>
-            <ul class="tags">
-              <li>Clinics &amp; doctors</li>
-              <li>Gyms &amp; studios</li>
-              <li>Interior designers</li>
-              <li>Shops &amp; restaurants</li>
-            </ul>
-            <a class="btn btn-mag" href="https://wa.me/+919365489154?text=Hi,%20can%20you%20show%20me%20a%20demo%20for%20my%20type%20of%20business">Ask to see yours →</a>
-          </div>
-        </article>
-
-      </div>
+ <section id="work">
+  <div class="wrap">
+   <div class="sec-h reveal"><span class="eyebrow">Live sites</span><h2>Real businesses, real booking forms</h2><p>Open any of these on your phone and try the enquiry form. That's the part most websites get wrong, and the part I care about most.</p></div>
+   <div class="work">
+    <article class="proj reveal">
+     <div class="pv"><div class="browser"><div class="bar"><i></i><i></i><i></i><span>7sisterstour.com</span></div><img src="/assets/work/7sisters-desk.webp" width="1200" height="750" loading="lazy" decoding="async" alt="7 Sisters Tour website on a laptop: Northeast India tour packages"></div><div class="phone"><img src="/assets/work/7sisters-mob.webp" width="360" height="740" loading="lazy" decoding="async" alt="7 Sisters Tour website on a phone"></div></div>
+     <div><span class="tag"><b>Client site</b>Tour operator · Assam</span><h3>Tour packages that book themselves</h3><p>Package pages with per-person pricing and inclusions, plus a booking form that captures traveller type, vehicle preference, dates and insurance — then opens WhatsApp with everything already filled in.</p>
+      <ul class="feats"><li>Package pricing pages</li><li>Multi-step booking form</li><li>WhatsApp handover</li><li>Car &amp; room enquiries</li><li>Gallery &amp; blog</li></ul>
+      <a class="live" href="https://7sisterstour.com" target="_blank" rel="noopener">Open the live site <svg width="18" height="18"><use href="#arrow"/></svg><small>7sisterstour.com</small></a></div>
+    </article>
+    <article class="proj reveal">
+     <div class="pv"><div class="browser"><div class="bar"><i></i><i></i><i></i><span>zanemedicos.alienweb.in</span></div><img src="/assets/work/zane-desk.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Zane Medicos &amp; Dental Clinic website on a laptop"></div><div class="phone"><img src="/assets/work/zane-mob.webp" width="360" height="740" loading="lazy" decoding="async" alt="Zane Medicos website on a phone"></div></div>
+     <div><span class="tag"><b>Client site</b>Clinic · Kayakuchi, Barpeta</span><h3>Three services, one clinic, one booking flow</h3><p>Dental treatment, psychiatry and de-addiction care, plus two-hour door-to-door medicine delivery — each explained in plain language with its own route to a WhatsApp appointment. Patients send a prescription photo and get a confirmation back.</p>
+      <ul class="feats"><li>Treatment listings</li><li>Doctor profile</li><li>Prescription upload flow</li><li>WhatsApp appointments</li><li>Local SEO setup</li></ul>
+      <a class="live" href="https://zanemedicos.alienweb.in" target="_blank" rel="noopener">Open the live site <svg width="18" height="18"><use href="#arrow"/></svg><small>zanemedicos.alienweb.in</small></a></div>
+    </article>
+    <article class="proj reveal">
+     <div class="pv"><div class="browser"><div class="bar"><i></i><i></i><i></i><span>Salma Enterprise</span></div><img src="/assets/work/salma-desk.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Salma Enterprise chilly powder website on a laptop"></div><div class="phone"><img src="/assets/work/salma-mob.webp" width="360" height="740" loading="lazy" decoding="async" alt="Salma Enterprise website on a phone"></div></div>
+     <div><span class="tag"><b>Client site</b>Food brand · Assam</span><h3>An order cart without a payment gateway</h3><p>Customers pick pack sizes, the total adds up live, and the whole order arrives on WhatsApp ready to confirm. A separate enquiry flow handles hotels and restaurants buying in bulk.</p>
+      <ul class="feats"><li>Live order cart</li><li>Bulk supply form</li><li>No gateway fees</li><li>FSSAI &amp; delivery info</li><li>FAQ section</li></ul>
+      <a class="live" href="https://salmaenterpri.pages.dev" target="_blank" rel="noopener">Open the live site <svg width="18" height="18"><use href="#arrow"/></svg><small>salmaenterpri.pages.dev</small></a></div>
+    </article>
+    <article class="proj reveal">
+     <div class="pv"><div class="browser"><div class="bar"><i></i><i></i><i></i><span>Sabina Tours</span></div><img src="/assets/work/sabina-desk.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Sabina Tours Goa website on a laptop"></div><div class="phone"><img src="/assets/work/sabina-mob.webp" width="360" height="740" loading="lazy" decoding="async" alt="Sabina Tours website on a phone"></div></div>
+     <div><span class="tag"><b>Client site</b>Tour operator · Goa</span><h3>Six services, one enquiry button</h3><p>Hotels, cars, bikes, scuba, water sports and party packages — each with its own enquiry route, all landing in the same WhatsApp inbox so nothing gets missed in season.</p>
+      <ul class="feats"><li>Service grid</li><li>Contact form</li><li>WhatsApp chat button</li><li>Mobile-first</li></ul>
+      <a class="live" href="https://sayedaminul01.github.io/sabinaTours/" target="_blank" rel="noopener">Open the live site <svg width="18" height="18"><use href="#arrow"/></svg><small>Sabina Tours</small></a></div>
+    </article>
+    <article class="proj reveal">
+     <div class="pv"><div class="browser"><div class="bar"><i></i><i></i><i></i><span>alienweb.in</span></div><img src="/assets/work/alienweb-desk.webp" width="1200" height="750" loading="lazy" decoding="async" alt="AlienWeb free online tools website on a laptop"></div><div class="phone"><img src="/assets/work/alienweb-mob.webp" width="360" height="740" loading="lazy" decoding="async" alt="AlienWeb tools on a phone"></div></div>
+     <div><span class="tag"><b class="own">My own product</b>Web app</span><h3>120 working tools in one site</h3><p>Built and run by me: PDF, image, text and calculator tools with search and categories, all running in the browser. Proof I can build the interactive parts, not only pages.</p>
+      <ul class="feats"><li>Interactive tools</li><li>Live search</li><li>SEO structured</li><li>Runs on any phone</li></ul>
+      <a class="live" href="https://alienweb.in" target="_blank" rel="noopener">Open the live site <svg width="18" height="18"><use href="#arrow"/></svg><small>alienweb.in</small></a></div>
+    </article>
+    <article class="proj reveal">
+     <div class="pv"><div class="browser"><div class="bar"><i></i><i></i><i></i><span>computer.alienweb.in</span></div><img src="/assets/work/computer-desk.webp" width="1200" height="750" loading="lazy" decoding="async" alt="AlienWeb computer courses website on a laptop"></div><div class="phone"><img src="/assets/work/computer-mob.webp" width="360" height="740" loading="lazy" decoding="async" alt="AlienWeb computer courses website on a phone"></div></div>
+     <div><span class="tag"><b class="own">My own product</b>Education</span><h3>Course listings and a blog engine</h3><p>A learning site for computer courses and vocational training, with a blog system behind it. The same structure works for any coaching centre or training institute.</p>
+      <ul class="feats"><li>Course pages</li><li>Blog system</li><li>Enquiry forms</li><li>Multi-page site</li></ul>
+      <a class="live" href="https://computer.alienweb.in" target="_blank" rel="noopener">Open the live site <svg width="18" height="18"><use href="#arrow"/></svg><small>computer.alienweb.in</small></a></div>
+    </article>
+    <div class="next reveal">
+     <div><span class="eyebrow" style="color:#c4b5fd">Could be yours next week</span><h3>Gyms, interiors, restaurants — ready to adapt</h3><p>The clinic, tour and food-brand builds above already cover a lot of ground, and I keep finished starting points for other trades too: a gym with a class timetable, an interior studio, a restaurant menu. If your business is one of those, we start from something already working instead of a blank page.</p></div>
+     <div><ul class="feats"><li>Clinics &amp; doctors</li><li>Gyms &amp; studios</li><li>Interior designers</li><li>Shops &amp; restaurants</li><li>Coaching centres</li></ul>
+      <a class="btn btn-wa" href="https://wa.me/919365489154?text=Hi%2C%20can%20you%20show%20me%20a%20demo%20for%20my%20type%20of%20business" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Ask to see a demo for yours</a></div>
     </div>
-  </section>
+   </div>
+  </div>
+ </section>
 
-  <!-- PRICING -->
-  <section id="pricing" class="dark">
-    <div class="wrap">
-      <div class="sec-head">
-        <p class="eyebrow">No "contact for quote"</p>
-        <h2>What it costs</h2>
-        <p>These are the actual prices. If your job needs more, I tell you before starting — never after.</p>
-      </div>
+ <section id="pricing">
+  <div class="wrap">
+   <div class="sec-h reveal"><span class="eyebrow">No “contact for quote”</span><h2>What it costs</h2><p>These are the actual prices. If your job needs more, I tell you before starting — never after.</p></div>
+   <div class="plans">
+    <div class="card plan reveal"><h3>One-page site</h3><div class="price">₹8,000</div><p>Everything on a single scrolling page with an enquiry form. Good for a single service or a launch.</p>
+     <ul><li><svg><use href="#ok"/></svg>One scrolling page, built for phones</li><li><svg><use href="#ok"/></svg>Enquiry form that opens WhatsApp</li><li><svg><use href="#ok"/></svg>Two rounds of changes</li><li><svg><use href="#ok"/></svg>Live in about a week</li></ul>
+     <a class="btn btn-line" href="https://wa.me/919365489154?text=Hi%2C%20I%20want%20a%20one-page%20website%20for%20my%20business" target="_blank" rel="noopener">Choose one-page</a></div>
+    <div class="card plan best reveal"><span class="badge">Most clients pick this</span><h3>Full business site</h3><div class="price">₹15,000</div><p>Five to six pages — home, services or packages, gallery, about, contact — with WhatsApp booking.</p>
+     <ul><li><svg><use href="#ok"/></svg>5–6 pages, built for phones</li><li><svg><use href="#ok"/></svg>WhatsApp booking or order forms</li><li><svg><use href="#ok"/></svg>Gallery, about and contact pages</li><li><svg><use href="#ok"/></svg>Two rounds of changes</li><li><svg><use href="#ok"/></svg>Live in about a week</li></ul>
+     <a class="btn btn-wa" href="https://wa.me/919365489154?text=Hi%2C%20I%20want%20a%20full%20business%20website" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Get started</a></div>
+   </div>
+   <div class="addons">
+    <div class="card addon reveal"><div><b>Your own domain</b><span>yourbusiness.com instead of a free address, set up and connected. First year included.</span></div><strong>₹4,500</strong></div>
+    <div class="card addon reveal"><div><b>Google &amp; AI search setup</b><span>Google Business Profile plus structured data for your hours, services and prices.</span></div><strong>₹3,000</strong></div>
+    <div class="card addon reveal"><div><b>Maintenance</b><span>Hosting, updates and small edits whenever you need them. Billed once a year.</span></div><strong>₹600/mo</strong></div>
+   </div>
+   <p class="note reveal"><b>50% to start, 50% on handover.</b> No monthly lock-in on the build. If you don't like the first draft, you pay nothing beyond the advance and keep the files.</p>
+  </div>
+ </section>
 
-      <div class="rates">
-        <div class="rate">
-          <span class="what">One-page site</span>
-          <span class="why">Everything on a single scrolling page with an enquiry form. Good for a single service or a launch.</span>
-          <span class="amt">₹8,000</span>
-        </div>
-        <div class="rate highlight">
-          <span class="what">Full business site</span>
-          <span class="why">Five to six pages — home, services or packages, gallery, about, contact — with WhatsApp booking. Most clients pick this.</span>
-          <span class="amt">₹15,000</span>
-        </div>
-        <div class="rate">
-          <span class="what">Your own domain</span>
-          <span class="why">yourbusiness.com instead of a free address, set up and connected. Domain for the first year included.</span>
-          <span class="amt">₹4,500</span>
-        </div>
-        <div class="rate">
-          <span class="what">Google &amp; AI search setup</span>
-          <span class="why">Google Business Profile plus the structured data that lets Google and AI assistants read your hours, services and prices.</span>
-          <span class="amt">₹3,000</span>
-        </div>
-        <div class="rate">
-          <span class="what">Maintenance</span>
-          <span class="why">Hosting, updates and small edits whenever you need them. Billed once a year.</span>
-          <span class="amt">₹600/mo</span>
-        </div>
-      </div>
+ <section id="process">
+  <div class="wrap">
+   <div class="sec-h reveal"><span class="eyebrow">Start to live</span><h2>Seven days, and you barely have to do anything</h2><p>The only things I need from you are photos, prices and your WhatsApp number. I handle the rest.</p></div>
+   <div class="steps">
+    <div class="card step reveal"><span class="day">Day 1</span><h3>One phone call</h3><p>Twenty minutes. What you sell, what you charge, and what you want customers to do when they land on the page.</p></div>
+    <div class="card step reveal"><span class="day">Day 2</span><h3>You send photos and prices</h3><p>On WhatsApp, however they come. Phone photos are fine. If you have none, I'll tell you exactly what to shoot.</p></div>
+    <div class="card step reveal"><span class="day">Day 3–5</span><h3>I build it</h3><p>You get a live link on day 4 to look at on your phone while it's still being built. Nothing is a surprise at the end.</p></div>
+    <div class="card step reveal"><span class="day">Day 6</span><h3>You tell me what to change</h3><p>Two rounds of changes included. Say it in a voice note if that's easier — most clients do.</p></div>
+    <div class="card step reveal"><span class="day">Day 7</span><h3>Live on your domain</h3><p>Connected, working on phones, enquiries reaching your WhatsApp. I send you a short video showing how to check them.</p></div>
+   </div>
+  </div>
+ </section>
 
-      <p class="terms">50% to start, 50% on handover. No monthly lock-in on the build. If you don't like the first draft, you pay nothing beyond the advance and keep the files.</p>
+ <section id="why">
+  <div class="wrap">
+   <div class="sec-h reveal"><span class="eyebrow">My promises</span><h2>Why small businesses work with me</h2></div>
+   <div class="prom">
+    <div class="card reveal"><svg><use href="#i-tag"/></svg><div><b>Real prices, agreed first</b><span>A fixed price before I start. Anything extra is agreed before, never added after.</span></div></div>
+    <div class="card reveal"><svg><use href="#i-key"/></svg><div><b>You own everything</b><span>The files, the domain and the accounts are in your name. Stop maintenance and nothing switches off.</span></div></div>
+    <div class="card reveal"><svg><use href="#i-camera"/></svg><div><b>Your photos, not stock</b><span>No stock photos of foreign models on Indian business sites — customers notice. Phone photos in daylight work.</span></div></div>
+    <div class="card reveal"><svg><use href="#i-phone"/></svg><div><b>Built for phones</b><span>Most of your customers will open the site on a phone, so every page and form is designed there first.</span></div></div>
+    <div class="card reveal"><svg><use href="#i-coin"/></svg><div><b>Half now, half when happy</b><span>You pay 50% to start and the rest only when the site is live and you're happy with it.</span></div></div>
+    <div class="card reveal"><svg><use href="#i-chat"/></svg><div><b>Talk to the person building it</b><span>You message me directly on WhatsApp — no sales team, no ticket numbers.</span></div></div>
+   </div>
+  </div>
+ </section>
+
+ <section id="faq" style="padding-top:20px">
+  <div class="wrap">
+   <div class="sec-h reveal"><span class="eyebrow">Asked most often</span><h2>Straight answers</h2></div>
+   <div class="faq">
+    <details class="reveal"><summary>I already have a Facebook page. Why do I need a website?</summary><p>Facebook shows your business to people who already follow you. A website shows up when someone searches “Meghalaya tour package” or “chilly powder supplier” and has never heard of you. Different job. Most of my clients keep both.</p></details>
+    <details class="reveal"><summary>Do I need to learn anything to run it?</summary><p>No. Enquiries come to your WhatsApp exactly like a normal message. If you want text or prices changed, you message me and it's done — that's what maintenance covers.</p></details>
+    <details class="reveal"><summary>What if I don't have good photos?</summary><p>Phone photos in daylight are enough for most businesses, and I'll send you a short list of exactly which shots to take. I don't use fake stock photos of foreign models on Indian business sites — customers notice.</p></details>
+    <details class="reveal"><summary>Can customers pay on the website?</summary><p>They can, but for most small businesses I recommend against it at first. Payment gateways take a cut and add paperwork. Taking the order on WhatsApp and collecting by UPI is faster and costs nothing. We can add a gateway later once orders are steady.</p></details>
+    <details class="reveal"><summary>What happens after the site is live?</summary><p>It's yours. The files, the domain, the account — all in your name. If you stop maintenance you keep everything; nothing switches off.</p></details>
+    <details class="reveal"><summary>How do I know you'll finish?</summary><p>You've seen four client sites above with working forms and real phone numbers on them. Call one of those businesses and ask about me. And you only pay half up front.</p></details>
+   </div>
+  </div>
+ </section>
+
+ <section id="contact" class="contact">
+  <div class="wrap">
+   <div>
+    <div class="sec-h" style="margin-bottom:0"><span class="eyebrow">Get a price</span><h2>Send me one message. I'll reply with a price.</h2><p>Tell me what your business does. No call scheduling, no sales pitch — a number and what's included.</p></div>
+    <div class="ways">
+     <a class="way" href="https://wa.me/919365489154?text=Hi%2C%20I%20want%20a%20website%20for%20my%20business" target="_blank" rel="noopener"><svg><use href="#wa"/></svg><div><b>WhatsApp</b><small>+91 93654 89154 · fastest reply</small></div></a>
+     <a class="way" href="tel:+919365489154"><svg><use href="#i-call"/></svg><div><b>Call</b><small>+91 93654 89154</small></div></a>
+     <a class="way" href="mailto:hello@alienweb.in?subject=Website%20for%20my%20business"><svg><use href="#i-mail"/></svg><div><b>Email</b><small>hello@alienweb.in</small></div></a>
     </div>
-  </section>
-
-  <!-- PROCESS -->
-  <section id="process">
-    <div class="wrap">
-      <div class="sec-head">
-        <p class="eyebrow">Start to live</p>
-        <h2>Seven days, and you barely have to do anything</h2>
-        <p>The only things I need from you are photos, prices and your WhatsApp number. I handle the rest.</p>
-      </div>
-
-      <div class="days">
-        <div class="day">
-          <span class="day-n">Day 1</span>
-          <h3>One phone call</h3>
-          <p>Twenty minutes. What you sell, what you charge, and what you want customers to do when they land on the page.</p>
-        </div>
-        <div class="day">
-          <span class="day-n">Day 2</span>
-          <h3>You send photos and prices</h3>
-          <p>On WhatsApp, however they come. Phone photos are fine. If you have none, I'll tell you exactly what to shoot.</p>
-        </div>
-        <div class="day">
-          <span class="day-n">Day 3–5</span>
-          <h3>I build it</h3>
-          <p>You get a live link on day 4 to look at on your phone while it's still being built. Nothing is a surprise at the end.</p>
-        </div>
-        <div class="day">
-          <span class="day-n">Day 6</span>
-          <h3>You tell me what to change</h3>
-          <p>Two rounds of changes included. Say it in a voice note if that's easier — most clients do.</p>
-        </div>
-        <div class="day">
-          <span class="day-n">Day 7</span>
-          <h3>Live on your domain</h3>
-          <p>Connected, working on phones, enquiries reaching your WhatsApp. I send you a short video showing how to check them.</p>
-        </div>
-      </div>
+   </div>
+   <form class="card" id="quote" novalidate>
+    <h3>Get a quote on WhatsApp</h3>
+    <p class="sub">Fill this in and press send: WhatsApp opens with your message ready. Nothing is stored on this site.</p>
+    <div class="two">
+     <label>Your name<input name="name" autocomplete="name" required placeholder="e.g. Rahul Das"></label>
+     <label>Business name<input name="biz" autocomplete="organization" placeholder="e.g. Das Travels"></label>
     </div>
-  </section>
-
-  <!-- FAQ -->
-  <section id="faq">
-    <div class="wrap">
-      <div class="sec-head">
-        <p class="eyebrow">Asked most often</p>
-        <h2>Straight answers</h2>
-      </div>
-
-      <div class="faq">
-        <details open>
-          <summary>I already have a Facebook page. Why do I need a website?</summary>
-          <p>Facebook shows your business to people who already follow you. A website shows up when someone searches "Meghalaya tour package" or "chilly powder supplier" and has never heard of you. Different job. Most of my clients keep both.</p>
-        </details>
-        <details>
-          <summary>Do I need to learn anything to run it?</summary>
-          <p>No. Enquiries come to your WhatsApp exactly like a normal message. If you want text or prices changed, you message me and it's done — that's what maintenance covers.</p>
-        </details>
-        <details>
-          <summary>What if I don't have good photos?</summary>
-          <p>Phone photos in daylight are enough for most businesses, and I'll send you a short list of exactly which shots to take. I don't use fake stock photos of foreign models on Indian business sites — customers notice.</p>
-        </details>
-        <details>
-          <summary>Can customers pay on the website?</summary>
-          <p>They can, but for most small businesses I recommend against it at first. Payment gateways take a cut and add paperwork. Taking the order on WhatsApp and collecting by UPI is faster and costs nothing. We can add a gateway later once orders are steady.</p>
-        </details>
-        <details>
-          <summary>What happens after the site is live?</summary>
-          <p>It's yours. The files, the domain, the account — all in your name. If you stop maintenance you keep everything; nothing switches off.</p>
-        </details>
-        <details>
-          <summary>How do I know you'll finish?</summary>
-          <p>You've seen five live sites above with working forms and real phone numbers on them. Call one of those businesses and ask about me. And you only pay half up front.</p>
-        </details>
-      </div>
+    <div class="two">
+     <label>Type of business<select name="type"><option>Tour &amp; travel</option><option>Clinic or doctor</option><option>Shop or food brand</option><option>Restaurant or café</option><option>Gym or studio</option><option>Coaching or training</option><option>Other</option></select></label>
+     <label>What do you need?<select name="need"><option>Full business site (₹15,000)</option><option>One-page site (₹8,000)</option><option>Online order cart</option><option>Google &amp; search setup</option><option>Fix or redesign my current site</option><option>Not sure yet</option></select></label>
     </div>
-  </section>
-
-  <!-- FINAL CTA -->
-  <section class="final">
-    <div class="wrap">
-      <h2>Send me one message. I'll reply with a price.</h2>
-      <p>Tell me what your business does. No forms, no call scheduling, no sales pitch — a number and what's included.</p>
-      <a class="btn" href="https://wa.me/919365489154?text=Hi,%20I%20want%20a%20website.%20My%20business%20is%3A%20">Message on WhatsApp</a>
-      <p class="who">Sayed Aminul · AlienWeb · Building websites for Indian small businesses</p>
-    </div>
-  </section>
-
+    <label>City<input name="city" autocomplete="address-level2" placeholder="e.g. Guwahati"></label>
+    <label>Anything else? <span style="font-weight:500;color:var(--muted)">(optional)</span><textarea name="msg" rows="3" placeholder="What you sell, your current website or Facebook page, when you need it…"></textarea></label>
+    <button class="btn btn-wa" type="submit"><svg><use href="#wa"/></svg>Send on WhatsApp</button>
+    <p class="fine">I usually reply the same day with a price and what's included.</p>
+   </form>
+  </div>
+ </section>
 </main>
 
 <footer>
-  <div class="wrap foot-line">
-    <span>© 2026 AlienWeb — Sayed Aminul</span>
-    <span><a href="mailto:hellowsupprt@gmail.com" style="color:inherit">hellowsupprt@gmail.com</a> · WhatsApp +91 93654 89154</span>
-  </div>
+ <div class="wrap">
+  <div><img src="/assets/logo-white.png" alt="AlienWeb" width="89" height="40" style="height:40px;width:auto;margin-bottom:12px"><p style="margin:0;max-width:380px">Sayed Aminul · AlienWeb. Building websites for Indian small businesses that turn visitors into WhatsApp enquiries.</p></div>
+  <div><h4>Contact</h4><ul><li><a href="https://wa.me/919365489154" target="_blank" rel="noopener">WhatsApp +91 93654 89154</a></li><li><a href="tel:+919365489154">Call +91 93654 89154</a></li><li><a href="mailto:hello@alienweb.in">hello@alienweb.in</a></li></ul></div>
+  <div><h4>More from AlienWeb</h4><ul><li><a href="https://alienweb.in/">120 free online tools</a></li><li><a href="https://alienweb.in/custom-calculators">Custom calculators</a></li><li><a href="https://computer.alienweb.in/">Computer courses</a></li></ul></div>
+ </div>
+ <div class="wrap copy">© <span id="yr">2026</span> AlienWeb — Sayed Aminul</div>
 </footer>
 
-<div class="callbar">
-  <a href="tel:+919365489154">Call me</a>
-  <a class="wa" href="https://wa.me/919365489154?text=Hi,%20I%20want%20a%20website%20for%20my%20business">WhatsApp</a>
-</div>
+<a class="fab" href="https://wa.me/919365489154?text=Hi%2C%20I%20want%20a%20website%20for%20my%20business" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg><use href="#wa"/></svg></a>
 
-<script type="application/ld+json">
-{
-  "@context":"https://schema.org",
-  "@type":"ProfessionalService",
-  "name":"AlienWeb",
-  "description":"Website design and development for clinics, tour operators, food brands and small businesses in India, with WhatsApp booking and enquiry forms. Delivered in one week from ₹8,000.",
-  "founder":{"@type":"Person","name":"Sayed Aminul"},
-  "areaServed":"IN",
-  "priceRange":"₹8000-₹15000",
-  "serviceType":["Website design","Small business website","Clinic website","Tour operator website","WhatsApp booking integration","Google Business Profile setup","Local SEO"],
-  "url":"https://agency.alienweb.in",
-  "telephone":"+919365489154",
-  "email":"hellowsupprt@gmail.com",
-  "address":{
-    "@type":"PostalAddress",
-    "streetAddress":"Chauliabari",
-    "addressLocality":"Bajali",
-    "addressRegion":"Assam",
-    "postalCode":"781318",
-    "addressCountry":"IN"
-  },
-  "geo":{"@type":"GeoCoordinates","latitude":26.5277013,"longitude":91.0876524},
-  "hasMap":"https://maps.app.goo.gl/WD5LsidiKyA3MwsV6"
-}
+<script>
+(function () {
+  var nav = document.getElementById('nav'), btn = document.querySelector('.menu-btn');
+  btn.addEventListener('click', function () { var o = nav.classList.toggle('open'); btn.setAttribute('aria-expanded', String(o)); });
+  nav.addEventListener('click', function (e) { if (e.target.tagName === 'A') { nav.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); } });
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  // enquiry form → WhatsApp message
+  document.getElementById('quote').addEventListener('submit', function (e) {
+    e.preventDefault(); var f = e.target, v = function (n) { return (f.elements[n].value || '').trim(); };
+    if (!v('name')) { f.elements.name.focus(); f.elements.name.setAttribute('aria-invalid', 'true'); return; }
+    var lines = ['Hi, I want a website.', 'Name: ' + v('name')];
+    if (v('biz')) lines.push('Business: ' + v('biz'));
+    lines.push('Type: ' + v('type'), 'I need: ' + v('need'));
+    if (v('city')) lines.push('City: ' + v('city'));
+    if (v('msg')) lines.push('Details: ' + v('msg'));
+    window.open('https://wa.me/919365489154?text=' + encodeURIComponent(lines.join('\n')), '_blank', 'noopener');
+  });
+  // gentle fade-in as sections scroll into view
+  var els = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) { els.forEach(function (el) { el.classList.add('in'); }); return; }
+  var io = new IntersectionObserver(function (es) { es.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }); }, { rootMargin: '0px 0px -8% 0px' });
+  els.forEach(function (el) { io.observe(el); });
+})();
 </script>
-
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"I already have a Facebook page. Why do I need a website?","acceptedAnswer":{"@type":"Answer","text":"Facebook shows your business to people who already follow you. A website shows up when someone searches for what you sell and has never heard of you. Most clients keep both."}},
+{"@type":"Question","name":"Do I need to learn anything to run it?","acceptedAnswer":{"@type":"Answer","text":"No. Enquiries come to your WhatsApp like a normal message. Text or price changes are done for you under maintenance."}},
+{"@type":"Question","name":"Can customers pay on the website?","acceptedAnswer":{"@type":"Answer","text":"They can, but for most small businesses taking the order on WhatsApp and collecting by UPI is faster and has no gateway fees. A gateway can be added later."}},
+{"@type":"Question","name":"What happens after the site is live?","acceptedAnswer":{"@type":"Answer","text":"The files, the domain and the accounts are in your name. If you stop maintenance you keep everything."}},
+{"@type":"Question","name":"How much does a website cost?","acceptedAnswer":{"@type":"Answer","text":"A one-page site is ₹8,000 and a full business site of five to six pages is ₹15,000. A domain is ₹4,500 with the first year included, Google and AI search setup is ₹3,000, and maintenance is ₹600 a month billed yearly."}}]}
+</script>
 </body>
 </html>

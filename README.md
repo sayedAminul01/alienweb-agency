@@ -6,13 +6,17 @@ GitHub Pages at [agency.alienweb.in](https://agency.alienweb.in).
 ## Structure
 
 - `index.html` — the entire landing page (self-contained, no build step)
+- `assets/` — logo, icons, share image (`og.jpg`) and portfolio screenshots in `assets/work/` (`<site>-desk.webp` 1200×750, `<site>-mob.webp` 360×740)
+- `404.html`, `robots.txt`, `sitemap.xml`
 - `CNAME` — GitHub Pages custom domain config (`agency.alienweb.in`)
 
 ## Editing
 
 Edit `index.html` directly, commit, and push to `main` — GitHub Pages redeploys
-automatically. See the comments near the top of the file for what to swap in
-(WhatsApp number, real screenshots for the `.frame-body` placeholders, etc).
+automatically. To add a project, copy one `<article class="proj">` block in the
+Work section and add its two screenshots to `assets/work/`. Prices appear in the
+Pricing section, the contact form's "What do you need?" list and the FAQ schema
+at the bottom: change all three together.
 
 ## DNS
 
