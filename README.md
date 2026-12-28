@@ -15,8 +15,9 @@ GitHub Pages at [agency.alienweb.in](https://agency.alienweb.in).
 Edit `index.html` directly, commit, and push to `main` — GitHub Pages redeploys
 automatically. To add a project, copy one `<article class="proj">` block in the
 Work section and add its two screenshots to `assets/work/`. Prices appear in the
-Pricing section, the contact form's "What do you need?" list and the FAQ schema
-at the bottom: change all three together.
+Pricing and Care plans sections, the contact form's "What do you need?" list,
+the ProfessionalService schema in the head and the FAQ schema at the bottom:
+change them together.
 
 ## DNS
 

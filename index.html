@@ -26,7 +26,7 @@
  "description":"Business websites with WhatsApp booking and enquiry forms for clinics, tour operators, food brands and local businesses in India.",
  "telephone":"+91-93654-89154","email":"hello@alienweb.in","priceRange":"₹8,000 – ₹15,000","areaServed":{"@type":"Country","name":"India"},
  "founder":{"@type":"Person","name":"Sayed Aminul"},"sameAs":["https://alienweb.in/"],
- "makesOffer":[{"@type":"Offer","name":"One-page website","price":"8000","priceCurrency":"INR"},{"@type":"Offer","name":"Full business website","price":"15000","priceCurrency":"INR"}]}
+ "makesOffer":[{"@type":"Offer","name":"One-page website","price":"8000","priceCurrency":"INR"},{"@type":"Offer","name":"Full business website","price":"15000","priceCurrency":"INR"},{"@type":"Offer","name":"Basic Care plan (monthly)","price":"499","priceCurrency":"INR"},{"@type":"Offer","name":"Business Care plan (monthly)","price":"999","priceCurrency":"INR"},{"@type":"Offer","name":"Growth Care plan (monthly)","price":"2499","priceCurrency":"INR"}]}
 </script>
 <style>
 :root{--ink:#0b0f1f;--ink2:#141a33;--fg:#18162a;--muted:#5d5a73;--line:#e7e5f0;--bg:#f7f6fb;--card:#fff;--violet:#7c3aed;--violet2:#a78bfa;--orange:#f59e0b;--wa:#22c55e;--wa2:#16a34a;--r:18px;
@@ -106,6 +106,7 @@ section{padding:88px 0}.sec-h{max-width:720px;margin-bottom:40px}.sec-h h2{font-
 .addons{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:18px}
 .addon{display:flex;justify-content:space-between;gap:14px;align-items:flex-start;padding:18px 20px}.addon b{font-size:16px}.addon span{display:block;color:var(--muted);font-size:14px;margin-top:2px}.addon strong{font:700 22px var(--head);white-space:nowrap}
 .note{margin:22px 0 0;padding:16px 20px;border-radius:14px;background:#ecfdf3;border:1px solid #bbf7d0;color:#14532d;font-size:15.5px}
+.plan .price small{margin-left:2px}.plan p.yr{margin:-2px 0 14px;font-size:14.5px;color:var(--wa2);font-weight:600}
 /* process */
 #process{background:#fff;border-block:1px solid var(--line)}
 .steps{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));counter-reset:s}
@@ -171,7 +172,7 @@ footer h4{color:#fff;font-size:15px;margin:0 0 10px}footer a{color:#d6d3ea;text-
  <div class="wrap">
   <a class="logo" href="#top" aria-label="AlienWeb home"><img src="/assets/logo-white.png" alt="AlienWeb" width="89" height="40"></a>
   <nav class="nav" id="nav" aria-label="Main">
-   <a href="#work">Work</a><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#process">How it works</a><a href="#faq">Questions</a><a href="#contact">Contact</a>
+   <a href="#work">Work</a><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#care">Care plans</a><a href="#process">How it works</a><a href="#faq">Questions</a><a href="#contact">Contact</a>
   </nav>
   <a class="btn btn-wa" href="https://wa.me/919365489154?text=Hi%2C%20I%20want%20a%20website%20for%20my%20business" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>WhatsApp</a>
   <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><svg width="24" height="24"><use href="#i-menu"/></svg></button>
@@ -220,7 +221,7 @@ footer h4{color:#fff;font-size:15px;margin:0 0 10px}footer a{color:#d6d3ea;text-
     <div class="card svc reveal"><div class="ic"><svg><use href="#i-chat"/></svg></div><h3>WhatsApp booking &amp; enquiry forms</h3><p>Customers fill in dates, people, service or prescription details; the message opens on WhatsApp with everything already filled in, ready for you to reply.</p></div>
     <div class="card svc reveal"><div class="ic"><svg><use href="#i-cart"/></svg></div><h3>Order carts, no payment gateway</h3><p>Customers pick products and pack sizes, the total adds up live, and the order arrives on WhatsApp. You collect by UPI — no gateway fees or paperwork.</p></div>
     <div class="card svc reveal"><div class="ic"><svg><use href="#i-search"/></svg></div><h3>Google &amp; AI search setup</h3><p>Your Google Business Profile plus the structured data that lets Google and AI assistants read your hours, services and prices, so people searching nearby find you.</p></div>
-    <div class="card svc reveal"><div class="ic"><svg><use href="#i-shield"/></svg></div><h3>Domain, hosting &amp; maintenance</h3><p>Your own .com or .in, connected and secured. Hosting, updates and small edits whenever you need them, so the site never goes out of date.</p></div>
+    <div class="card svc reveal"><div class="ic"><svg><use href="#i-shield"/></svg></div><h3>Domain, hosting &amp; care plans</h3><p>Your own .com or .in, connected and secured. After launch, a care plan from ₹499 a month covers hosting, security and your updates. <a href="#care">See care plans →</a></p></div>
     <div class="card svc reveal"><div class="ic"><svg><use href="#i-calc"/></svg></div><h3>Calculators &amp; custom tools</h3><p>Price, EMI or quote calculators built into your site, from the team behind 120 free tools on alienweb.in. <a href="https://alienweb.in/custom-calculators">See examples →</a></p></div>
    </div>
   </div>
@@ -289,9 +290,21 @@ footer h4{color:#fff;font-size:15px;margin:0 0 10px}footer a{color:#d6d3ea;text-
    <div class="addons">
     <div class="card addon reveal"><div><b>Your own domain</b><span>yourbusiness.com instead of a free address, set up and connected. First year included.</span></div><strong>₹4,500</strong></div>
     <div class="card addon reveal"><div><b>Google &amp; AI search setup</b><span>Google Business Profile plus structured data for your hours, services and prices.</span></div><strong>₹3,000</strong></div>
-    <div class="card addon reveal"><div><b>Maintenance</b><span>Hosting, updates and small edits whenever you need them. Billed once a year.</span></div><strong>₹600/mo</strong></div>
    </div>
    <p class="note reveal"><b>50% to start, 50% on handover.</b> No monthly lock-in on the build. If you don't like the first draft, you pay nothing beyond the advance and keep the files.</p>
+   <div class="sec-h reveal" id="care" style="margin:64px 0 28px"><span class="eyebrow">After launch</span><h2>Care plans: your site looked after every month</h2><p>Hosting, security and your updates handled, so the site never goes out of date. Send changes on WhatsApp; I do the rest.</p></div>
+   <div class="plans care">
+    <div class="card plan reveal"><h3>Basic Care</h3><div class="price">₹499<small>/month</small></div><p class="yr">or ₹4,999 a year (2 months free)</p>
+     <ul><li><svg><use href="#ok"/></svg>Hosting and https (SSL) kept running</li><li><svg><use href="#ok"/></svg>Domain renewal handled on time</li><li><svg><use href="#ok"/></svg>Site watched daily, fixed the same day if down</li><li><svg><use href="#ok"/></svg>Monthly backup</li><li><svg><use href="#ok"/></svg>2 updates a month: prices, offers, photos, timings</li><li><svg><use href="#ok"/></svg>WhatsApp reply within 1 working day</li></ul>
+     <a class="btn btn-line" href="https://wa.me/919365489154?text=Hi%2C%20I%20want%20the%20Basic%20Care%20plan%20for%20my%20website" target="_blank" rel="noopener">Choose Basic</a></div>
+    <div class="card plan best reveal"><span class="badge">Most popular</span><h3>Business Care</h3><div class="price">₹999<small>/month</small></div><p class="yr">or ₹9,999 a year (2 months free)</p>
+     <ul><li><svg><use href="#ok"/></svg>Everything in Basic</li><li><svg><use href="#ok"/></svg>6 updates a month</li><li><svg><use href="#ok"/></svg>Google Business Profile kept fresh, 2 posts a month</li><li><svg><use href="#ok"/></svg>Monthly report: visitors, calls and WhatsApp clicks</li><li><svg><use href="#ok"/></svg>Monthly speed and security check</li><li><svg><use href="#ok"/></svg>Same-day WhatsApp reply</li></ul>
+     <a class="btn btn-wa" href="https://wa.me/919365489154?text=Hi%2C%20I%20want%20the%20Business%20Care%20plan%20for%20my%20website" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Choose Business</a></div>
+    <div class="card plan reveal"><h3>Growth Care</h3><div class="price">₹2,499<small>/month</small></div><p class="yr">or ₹24,999 a year (2 months free)</p>
+     <ul><li><svg><use href="#ok"/></svg>Everything in Business</li><li><svg><use href="#ok"/></svg>Unlimited small updates</li><li><svg><use href="#ok"/></svg>Google post every week, plus review reply drafts</li><li><svg><use href="#ok"/></svg>2 new pages or blog posts a month</li><li><svg><use href="#ok"/></svg>Festival and season offer banners</li><li><svg><use href="#ok"/></svg>Local search improvements every 3 months</li><li><svg><use href="#ok"/></svg>30-minute planning call each month</li></ul>
+     <a class="btn btn-line" href="https://wa.me/919365489154?text=Hi%2C%20I%20want%20the%20Growth%20Care%20plan%20for%20my%20website" target="_blank" rel="noopener">Choose Growth</a></div>
+   </div>
+   <p class="note reveal"><b>Simple terms:</b> paid in advance by the 5th of each month (UPI or bank transfer), or once a year for 2 months free. No lock-in: cancel any time with 15 days' notice. The content and the domain always belong to you. A redesign, big new features, ad budgets and the yearly domain fee are quoted separately.</p>
   </div>
  </section>
 
@@ -313,7 +326,7 @@ footer h4{color:#fff;font-size:15px;margin:0 0 10px}footer a{color:#d6d3ea;text-
    <div class="sec-h reveal"><span class="eyebrow">My promises</span><h2>Why small businesses work with me</h2></div>
    <div class="prom">
     <div class="card reveal"><svg><use href="#i-tag"/></svg><div><b>Real prices, agreed first</b><span>A fixed price before I start. Anything extra is agreed before, never added after.</span></div></div>
-    <div class="card reveal"><svg><use href="#i-key"/></svg><div><b>You own everything</b><span>The files, the domain and the accounts are in your name. Stop maintenance and nothing switches off.</span></div></div>
+    <div class="card reveal"><svg><use href="#i-key"/></svg><div><b>You own everything</b><span>The files, the domain and the accounts are in your name. Stop your care plan and nothing switches off.</span></div></div>
     <div class="card reveal"><svg><use href="#i-camera"/></svg><div><b>Your photos, not stock</b><span>No stock photos of foreign models on Indian business sites — customers notice. Phone photos in daylight work.</span></div></div>
     <div class="card reveal"><svg><use href="#i-phone"/></svg><div><b>Built for phones</b><span>Most of your customers will open the site on a phone, so every page and form is designed there first.</span></div></div>
     <div class="card reveal"><svg><use href="#i-coin"/></svg><div><b>Half now, half when happy</b><span>You pay 50% to start and the rest only when the site is live and you're happy with it.</span></div></div>
@@ -327,10 +340,10 @@ footer h4{color:#fff;font-size:15px;margin:0 0 10px}footer a{color:#d6d3ea;text-
    <div class="sec-h reveal"><span class="eyebrow">Asked most often</span><h2>Straight answers</h2></div>
    <div class="faq">
     <details class="reveal"><summary>I already have a Facebook page. Why do I need a website?</summary><p>Facebook shows your business to people who already follow you. A website shows up when someone searches “Meghalaya tour package” or “chilly powder supplier” and has never heard of you. Different job. Most of my clients keep both.</p></details>
-    <details class="reveal"><summary>Do I need to learn anything to run it?</summary><p>No. Enquiries come to your WhatsApp exactly like a normal message. If you want text or prices changed, you message me and it's done — that's what maintenance covers.</p></details>
+    <details class="reveal"><summary>Do I need to learn anything to run it?</summary><p>No. Enquiries come to your WhatsApp exactly like a normal message. If you want text or prices changed, you message me and it's done — that's what a care plan covers.</p></details>
     <details class="reveal"><summary>What if I don't have good photos?</summary><p>Phone photos in daylight are enough for most businesses, and I'll send you a short list of exactly which shots to take. I don't use fake stock photos of foreign models on Indian business sites — customers notice.</p></details>
     <details class="reveal"><summary>Can customers pay on the website?</summary><p>They can, but for most small businesses I recommend against it at first. Payment gateways take a cut and add paperwork. Taking the order on WhatsApp and collecting by UPI is faster and costs nothing. We can add a gateway later once orders are steady.</p></details>
-    <details class="reveal"><summary>What happens after the site is live?</summary><p>It's yours. The files, the domain, the account — all in your name. If you stop maintenance you keep everything; nothing switches off.</p></details>
+    <details class="reveal"><summary>What happens after the site is live?</summary><p>It's yours. The files, the domain, the account — all in your name. If you stop your care plan you keep everything; nothing switches off.</p></details>
     <details class="reveal"><summary>How do I know you'll finish?</summary><p>You've seen four client sites above with working forms and real phone numbers on them. Call one of those businesses and ask about me. And you only pay half up front.</p></details>
    </div>
   </div>
@@ -355,7 +368,7 @@ footer h4{color:#fff;font-size:15px;margin:0 0 10px}footer a{color:#d6d3ea;text-
     </div>
     <div class="two">
      <label>Type of business<select name="type"><option>Tour &amp; travel</option><option>Clinic or doctor</option><option>Shop or food brand</option><option>Restaurant or café</option><option>Gym or studio</option><option>Coaching or training</option><option>Other</option></select></label>
-     <label>What do you need?<select name="need"><option>Full business site (₹15,000)</option><option>One-page site (₹8,000)</option><option>Online order cart</option><option>Google &amp; search setup</option><option>Fix or redesign my current site</option><option>Not sure yet</option></select></label>
+     <label>What do you need?<select name="need"><option>Full business site (₹15,000)</option><option>One-page site (₹8,000)</option><option>Online order cart</option><option>Google &amp; search setup</option><option>Care plan for my current site</option><option>Fix or redesign my current site</option><option>Not sure yet</option></select></label>
     </div>
     <label>City<input name="city" autocomplete="address-level2" placeholder="e.g. Guwahati"></label>
     <label>Anything else? <span style="font-weight:500;color:var(--muted)">(optional)</span><textarea name="msg" rows="3" placeholder="What you sell, your current website or Facebook page, when you need it…"></textarea></label>
@@ -404,10 +417,10 @@ footer h4{color:#fff;font-size:15px;margin:0 0 10px}footer a{color:#d6d3ea;text-
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"I already have a Facebook page. Why do I need a website?","acceptedAnswer":{"@type":"Answer","text":"Facebook shows your business to people who already follow you. A website shows up when someone searches for what you sell and has never heard of you. Most clients keep both."}},
-{"@type":"Question","name":"Do I need to learn anything to run it?","acceptedAnswer":{"@type":"Answer","text":"No. Enquiries come to your WhatsApp like a normal message. Text or price changes are done for you under maintenance."}},
+{"@type":"Question","name":"Do I need to learn anything to run it?","acceptedAnswer":{"@type":"Answer","text":"No. Enquiries come to your WhatsApp like a normal message. Text or price changes are done for you under a care plan."}},
 {"@type":"Question","name":"Can customers pay on the website?","acceptedAnswer":{"@type":"Answer","text":"They can, but for most small businesses taking the order on WhatsApp and collecting by UPI is faster and has no gateway fees. A gateway can be added later."}},
-{"@type":"Question","name":"What happens after the site is live?","acceptedAnswer":{"@type":"Answer","text":"The files, the domain and the accounts are in your name. If you stop maintenance you keep everything."}},
-{"@type":"Question","name":"How much does a website cost?","acceptedAnswer":{"@type":"Answer","text":"A one-page site is ₹8,000 and a full business site of five to six pages is ₹15,000. A domain is ₹4,500 with the first year included, Google and AI search setup is ₹3,000, and maintenance is ₹600 a month billed yearly."}}]}
+{"@type":"Question","name":"What happens after the site is live?","acceptedAnswer":{"@type":"Answer","text":"The files, the domain and the accounts are in your name. If you stop your care plan you keep everything."}},
+{"@type":"Question","name":"How much does a website cost?","acceptedAnswer":{"@type":"Answer","text":"A one-page site is ₹8,000 and a full business site of five to six pages is ₹15,000. A domain is ₹4,500 with the first year included, Google and AI search setup is ₹3,000. After launch, care plans cost ₹499, ₹999 or ₹2,499 a month, or ₹4,999, ₹9,999 or ₹24,999 for a year."}}]}
 </script>
 </body>
 </html>
