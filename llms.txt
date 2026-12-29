@@ -1,0 +1,24 @@
+# AlienWeb Agency
+
+> AlienWeb, run by Sayed Aminul, builds business websites for small businesses in India: clinics, tour operators, food brands, shops and coaching centres. Each site sends booking and order enquiries straight to the owner's WhatsApp. Fixed prices, live in about a week.
+
+## Prices
+- One-page site: ₹8,000
+- Full business site (5–6 pages with WhatsApp booking): ₹15,000
+- Own domain, set up and connected, first year included: ₹4,500
+- Google Business Profile and AI search setup: ₹3,000
+- Care plans after launch: Basic ₹499, Business ₹999 or Growth ₹2,499 a month (₹4,999, ₹9,999 or ₹24,999 a year)
+- Payment: 50% to start, 50% on handover
+
+## Work (live sites)
+- [7 Sisters Tour](https://7sisterstour.com): tour operator in Assam, package pages and a multi-step booking form that opens WhatsApp
+- [Zane Medicos & Dental Clinic](https://zanemedicos.alienweb.in): clinic in Kayakuchi, Barpeta, treatments and WhatsApp appointments with prescription upload
+- [Salma Enterprise](https://salmaenterpri.pages.dev): Assam chilly powder brand, order cart without a payment gateway
+- [Sabina Tours](https://sayedaminul01.github.io/sabinaTours/): Goa tour operator, six services with one enquiry route
+- [AlienWeb tools](https://alienweb.in): 120 free browser-based tools, built and run by AlienWeb
+- [AlienWeb computer courses](https://computer.alienweb.in): course listings and a blog
+
+## Contact
+- [Agency website](https://agency.alienweb.in/)
+- WhatsApp or call: +91 93654 89154
+- Email: hello@alienweb.in
