@@ -22,6 +22,14 @@
       else window.open('https://wa.me/' + f.getAttribute('data-wa') + '?text=' + encodeURIComponent(text), '_blank', 'noopener');
     });
   }
+  // Plan buttons (data-need) pre-select "What do you need?" in the quote form
+  document.querySelectorAll('[data-need]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      var s = document.querySelector('#quote select[name=need]'), v = a.getAttribute('data-need'); if (!s) return;
+      for (var i = 0; i < s.options.length; i++) if (s.options[i].text === v) { s.selectedIndex = i; return; }
+      s.add(new Option(v, v, true, true), 0);
+    });
+  });
   // Suggest the other version: visitors outside India on the India page, and the other way round
   var geo = document.getElementById('geo');
   if (geo) {

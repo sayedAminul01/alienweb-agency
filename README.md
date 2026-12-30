@@ -6,7 +6,8 @@ GitHub Pages at [agency.alienweb.in](https://agency.alienweb.in).
 ## Structure
 
 - `index.html` — the India page (₹ prices, WhatsApp-first); `international/index.html` — the international page (USD prices, email + WhatsApp). No build step.
-- `assets/site.css`, `assets/site.js` — styles and script shared by both pages (bump the `?v=` in both pages after editing)
+- `guwahati/index.html` — business setup in Guwahati (registrations, Google, website, marketplaces) with launch-offer prices valid till 31 March 2027 and the later price shown under each
+- `assets/site.css`, `assets/site.js` — styles and script shared by both pages (bump the `?v=` in all three pages after editing)
 - `assets/` — logo, icons, share image (`og.jpg`) and portfolio screenshots in `assets/work/` (`<site>-desk.webp` 1200×750, `<site>-mob.webp` 360×740)
 - `404.html`, `robots.txt`, `sitemap.xml` (with hreflang), `llms.txt`, IndexNow key file
 - `CNAME` — GitHub Pages custom domain config (`agency.alienweb.in`)
