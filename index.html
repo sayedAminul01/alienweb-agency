@@ -6,6 +6,9 @@
 <title>AlienWeb — Business Websites with WhatsApp Booking, Live in 7 Days</title>
 <meta name="description" content="Websites for clinics, tour operators, food brands and local businesses, with booking and order forms that send every enquiry to your WhatsApp. Fixed price from ₹8,000, live in about a week.">
 <link rel="canonical" href="https://agency.alienweb.in/">
+<link rel="alternate" hreflang="en-IN" href="https://agency.alienweb.in/">
+<link rel="alternate" hreflang="en" href="https://agency.alienweb.in/international/">
+<link rel="alternate" hreflang="x-default" href="https://agency.alienweb.in/international/">
 <meta name="theme-color" content="#0b0f1f">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -28,124 +31,7 @@
  "founder":{"@type":"Person","name":"Sayed Aminul"},"sameAs":["https://alienweb.in/"],
  "makesOffer":[{"@type":"Offer","name":"One-page website","price":"8000","priceCurrency":"INR"},{"@type":"Offer","name":"Full business website","price":"15000","priceCurrency":"INR"},{"@type":"Offer","name":"Basic Care plan (monthly)","price":"499","priceCurrency":"INR"},{"@type":"Offer","name":"Business Care plan (monthly)","price":"999","priceCurrency":"INR"},{"@type":"Offer","name":"Growth Care plan (monthly)","price":"2499","priceCurrency":"INR"}]}
 </script>
-<style>
-:root{--ink:#0b0f1f;--ink2:#141a33;--fg:#18162a;--muted:#5d5a73;--line:#e7e5f0;--bg:#f7f6fb;--card:#fff;--violet:#7c3aed;--violet2:#a78bfa;--orange:#f59e0b;--wa:#22c55e;--wa2:#16a34a;--r:18px;
-  --sh:0 1px 2px rgba(16,12,40,.06),0 12px 32px -14px rgba(16,12,40,.18);--head:'Bricolage Grotesque',system-ui,sans-serif;--body:'Inter Tight',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{margin:0;font:17px/1.6 var(--body);color:var(--fg);background:var(--bg);-webkit-font-smoothing:antialiased}
-img{max-width:100%;height:auto;display:block}a{color:var(--violet)}
-h1,h2,h3{font-family:var(--head);line-height:1.12;letter-spacing:-.02em;margin:0}
-.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:14px;font:700 16px var(--body);text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .15s,box-shadow .15s,background .15s}
-.btn:hover{transform:translateY(-1px)}.btn svg{width:20px;height:20px;flex:none}
-.btn-wa{background:var(--wa);color:#04210f;box-shadow:0 10px 26px -10px rgba(34,197,94,.7)}.btn-wa:hover{background:#2bd667}
-.btn-ghost{background:rgba(255,255,255,.06);color:#fff;border-color:rgba(255,255,255,.22)}.btn-ghost:hover{background:rgba(255,255,255,.12)}
-.btn-dark{background:var(--ink);color:#fff}.btn-line{background:#fff;color:var(--fg);border-color:var(--line)}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--violet)}
-.eyebrow::before{content:"";width:18px;height:2px;background:currentColor;border-radius:2px}
-/* header */
-.hdr{position:sticky;top:0;z-index:50;background:rgba(11,15,31,.86);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid rgba(255,255,255,.07)}
-.hdr .wrap{display:flex;align-items:center;gap:20px;height:68px}
-.logo img{height:40px;width:auto}
-.nav{display:flex;gap:4px;margin-left:auto}.nav a{color:#d6d3ea;text-decoration:none;font-weight:600;font-size:15px;padding:8px 12px;border-radius:10px}.nav a:hover{color:#fff;background:rgba(255,255,255,.07)}
-.hdr .btn{min-height:42px;padding:0 16px;font-size:15px}
-.menu-btn{display:none;margin-left:auto;width:44px;height:44px;border-radius:12px;border:1px solid rgba(255,255,255,.2);background:none;color:#fff}
-@media (max-width:900px){.nav{position:fixed;inset:68px 0 auto 0;flex-direction:column;padding:12px 20px 20px;background:var(--ink);border-bottom:1px solid rgba(255,255,255,.08);display:none}.nav.open{display:flex}.nav a{font-size:17px;padding:12px}.menu-btn{display:grid;place-items:center}.hdr .btn{display:none}}
-/* hero */
-.hero{position:relative;overflow:hidden;color:#fff;background:radial-gradient(70% 70% at 85% 10%,rgba(124,58,237,.45),transparent 60%),radial-gradient(50% 60% at 0% 100%,rgba(245,158,11,.14),transparent 60%),var(--ink);padding:64px 0 90px}
-.hero .wrap{display:grid;gap:48px;align-items:center}
-@media (min-width:980px){.hero .wrap{grid-template-columns:1.05fr 1fr}}
-.hero .eyebrow{color:#c4b5fd}
-.hero h1{font-size:clamp(36px,5.6vw,62px);margin:16px 0 18px}.hero h1 em{font-style:normal;background:linear-gradient(90deg,#4ade80,#22d3ee);-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero p.lead{font-size:clamp(17px,2vw,19px);color:#c9c6df;max-width:600px;margin:0 0 28px}
-.cta{display:flex;flex-wrap:wrap;gap:12px}
-.ticks{display:flex;flex-wrap:wrap;gap:10px 22px;list-style:none;padding:0;margin:26px 0 0;color:#cfcce4;font-size:15px}
-.ticks li{display:flex;align-items:center;gap:8px}.ticks svg{width:18px;height:18px;color:#4ade80;flex:none}
-.show{position:relative;min-height:340px}
-.browser{position:relative;border-radius:14px;overflow:hidden;background:#1b1f35;box-shadow:0 40px 80px -30px rgba(0,0,0,.7),0 0 0 1px rgba(255,255,255,.08)}
-.browser .bar{display:flex;align-items:center;gap:6px;height:30px;padding:0 12px;background:#232842}.browser .bar i{width:10px;height:10px;border-radius:50%;background:#3b405e}
-.browser .bar span{margin-left:10px;flex:1;max-width:260px;height:18px;border-radius:6px;background:#2d3352;color:#a9a6c6;font-size:11px;line-height:18px;padding:0 8px;overflow:hidden;white-space:nowrap}
-.phone{position:absolute;width:36%;max-width:190px;border-radius:26px;padding:7px;background:#12142a;box-shadow:0 30px 60px -20px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.1)}
-.phone img{border-radius:20px;aspect-ratio:360/740;object-fit:cover;object-position:top}
-.hero .phone{right:-6px;bottom:-56px}
-.chip{position:absolute;left:-14px;bottom:24px;display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:14px;background:#fff;color:var(--fg);font-size:14px;font-weight:600;box-shadow:0 16px 40px -14px rgba(0,0,0,.55)}
-.chip b{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--wa);color:#fff}.chip b svg{width:18px;height:18px}.chip small{display:block;font-weight:500;color:var(--muted);font-size:12px}
-@media (max-width:600px){.hero{padding:44px 0 80px}.chip{left:8px;bottom:-20px}.hero .phone{right:6px;bottom:-48px;width:34%}}
-/* stats */
-.stats{position:relative;z-index:2;margin-top:-40px}
-.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);background:var(--card);border-radius:var(--r);box-shadow:var(--sh);border:1px solid var(--line)}
-.stat{padding:22px 18px;text-align:center}.stat+.stat{border-left:1px solid var(--line)}
-.stat b{display:block;font:700 clamp(26px,3.4vw,34px) var(--head);letter-spacing:-.02em}.stat span{color:var(--muted);font-size:14px}
-@media (max-width:700px){.stats .wrap{grid-template-columns:1fr 1fr}.stat:nth-child(3){border-left:0}.stat:nth-child(n+3){border-top:1px solid var(--line)}}
-/* sections */
-section{padding:88px 0}.sec-h{max-width:720px;margin-bottom:40px}.sec-h h2{font-size:clamp(30px,4vw,44px);margin:12px 0 12px}.sec-h p{color:var(--muted);margin:0;font-size:18px}
-.grid{display:grid;gap:18px}.g3{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px;box-shadow:var(--sh)}
-.svc .ic{display:grid;place-items:center;width:50px;height:50px;border-radius:14px;background:linear-gradient(135deg,rgba(124,58,237,.12),rgba(34,211,238,.12));color:var(--violet);margin-bottom:16px}.svc .ic svg{width:26px;height:26px}
-.svc h3{font-size:21px;margin-bottom:8px}.svc p{margin:0;color:var(--muted);font-size:16px}.svc a{font-weight:700;font-size:15px}
-/* work */
-#work{background:#fff;border-block:1px solid var(--line)}
-.work{display:grid;gap:26px}
-.proj{display:grid;gap:26px;align-items:center;padding:26px;border-radius:24px;border:1px solid var(--line);background:linear-gradient(180deg,#fff,#fbfaff)}
-@media (min-width:900px){.proj{grid-template-columns:1.1fr 1fr;padding:34px}.proj:nth-child(even) .pv{order:2}}
-.pv{position:relative;padding-bottom:30px}.pv .phone{right:-8px;bottom:0;width:30%;max-width:150px}
-.tag{display:inline-flex;gap:8px;align-items:center;font-size:13px;font-weight:700;color:var(--muted)}.tag b{padding:3px 10px;border-radius:99px;background:#ede9fe;color:var(--violet);font-size:12px;letter-spacing:.02em}.tag b.own{background:#fff7e6;color:#b45309}
-.proj h3{font-size:clamp(24px,2.6vw,30px);margin:10px 0 10px}.proj p{color:var(--muted);margin:0 0 16px}
-.feats{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0 0 20px}.feats li{padding:6px 12px;border-radius:99px;background:var(--bg);border:1px solid var(--line);font-size:14px;font-weight:600}
-.live{display:inline-flex;align-items:center;gap:8px;font-weight:700;text-decoration:none}.live small{color:var(--muted);font-weight:500}
-.next{display:grid;gap:20px;align-items:center;padding:30px;border-radius:24px;color:#fff;background:radial-gradient(80% 120% at 100% 0%,rgba(124,58,237,.5),transparent 60%),var(--ink)}
-@media (min-width:900px){.next{grid-template-columns:1.4fr 1fr}}
-.next h3{font-size:28px;margin:8px 0 10px}.next p{color:#c9c6df;margin:0}.next .feats li{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.14);color:#fff}
-/* pricing */
-.plans{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));align-items:stretch}
-.plan{position:relative;display:flex;flex-direction:column;padding:30px}.plan.best{border:2px solid var(--violet);box-shadow:0 24px 50px -24px rgba(124,58,237,.5)}
-.plan .badge{position:absolute;top:-13px;left:26px;padding:4px 12px;border-radius:99px;background:var(--violet);color:#fff;font-size:12.5px;font-weight:700}
-.plan h3{font-size:22px}.plan .price{font:700 44px var(--head);letter-spacing:-.03em;margin:12px 0 4px}.plan .price small{font:500 15px var(--body);color:var(--muted)}
-.plan p{color:var(--muted);margin:0 0 16px}.plan ul{list-style:none;padding:0;margin:0 0 24px;display:grid;gap:9px;flex:1}
-.plan li{display:flex;gap:10px;font-size:15.5px}.plan li svg{width:18px;height:18px;color:var(--wa2);flex:none;margin-top:3px}
-.addons{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:18px}
-.addon{display:flex;justify-content:space-between;gap:14px;align-items:flex-start;padding:18px 20px}.addon b{font-size:16px}.addon span{display:block;color:var(--muted);font-size:14px;margin-top:2px}.addon strong{font:700 22px var(--head);white-space:nowrap}
-.note{margin:22px 0 0;padding:16px 20px;border-radius:14px;background:#ecfdf3;border:1px solid #bbf7d0;color:#14532d;font-size:15.5px}
-.plan .price small{margin-left:2px}.plan p.yr{margin:-2px 0 14px;font-size:14.5px;color:var(--wa2);font-weight:600}
-/* process */
-#process{background:#fff;border-block:1px solid var(--line)}
-.steps{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));counter-reset:s}
-.step{position:relative;padding:24px 22px}.step .day{font-size:13px;font-weight:700;color:var(--violet);text-transform:uppercase;letter-spacing:.06em}
-.step h3{font-size:19px;margin:8px 0 8px}.step p{margin:0;color:var(--muted);font-size:15.5px}
-/* promises */
-.prom{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
-.prom>div{display:flex;gap:14px;padding:22px}.prom svg{width:26px;height:26px;color:var(--violet);flex:none}.prom b{display:block;margin-bottom:2px}.prom span{color:var(--muted);font-size:15.5px}
-/* faq */
-.faq{display:grid;gap:12px;max-width:860px}
-.faq details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:0 22px}
-.faq summary{cursor:pointer;list-style:none;padding:20px 30px 20px 0;font-weight:700;font-size:17.5px;position:relative}.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";position:absolute;right:0;top:16px;font-size:24px;color:var(--violet);transition:transform .2s}.faq details[open] summary::after{transform:rotate(45deg)}
-.faq details p{margin:0 0 20px;color:var(--muted)}
-/* contact */
-.contact{color:#fff;background:radial-gradient(60% 80% at 100% 0%,rgba(124,58,237,.45),transparent 60%),var(--ink)}
-.contact .wrap{display:grid;gap:34px}
-@media (min-width:960px){.contact .wrap{grid-template-columns:1fr 1.05fr;align-items:start}}
-.contact .sec-h p{color:#c9c6df}.contact .eyebrow{color:#c4b5fd}
-.ways{display:grid;gap:12px;margin-top:26px}
-.way{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:16px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:#fff;text-decoration:none}
-.way:hover{background:rgba(255,255,255,.1)}.way svg{width:24px;height:24px;flex:none;color:#4ade80}.way small{display:block;color:#b8b5d2}
-form.card{color:var(--fg);padding:28px}
-form h3{font-size:22px;margin-bottom:4px}form .sub{color:var(--muted);margin:0 0 18px;font-size:15px}
-label{display:grid;gap:6px;font-weight:600;font-size:14.5px;margin-bottom:14px}
-input,select,textarea{font:inherit;font-size:16px;padding:12px 14px;border-radius:12px;border:1px solid #d9d6e6;background:#fff;color:var(--fg);width:100%}
-input:focus,select:focus,textarea:focus{outline:2px solid var(--violet);outline-offset:1px;border-color:transparent}
-.two{display:grid;gap:0 14px}@media (min-width:560px){.two{grid-template-columns:1fr 1fr}}
-form .btn{width:100%;margin-top:6px}form .fine{margin:12px 0 0;color:var(--muted);font-size:13.5px;text-align:center}
-/* footer */
-footer{background:#070a16;color:#a9a6c6;padding:44px 0 30px;font-size:15px}
-footer .wrap{display:grid;gap:26px}@media (min-width:800px){footer .wrap{grid-template-columns:1.4fr 1fr 1fr}}
-footer h4{color:#fff;font-size:15px;margin:0 0 10px}footer a{color:#d6d3ea;text-decoration:none}footer a:hover{color:#fff}footer ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}
-.copy{border-top:1px solid rgba(255,255,255,.08);margin-top:26px;padding-top:18px;font-size:14px}
-.fab{position:fixed;right:18px;bottom:18px;z-index:40;display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:var(--wa);color:#fff;box-shadow:0 12px 30px -8px rgba(22,163,74,.75)}
-.fab svg{width:30px;height:30px}
-.reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}.reveal.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.btn{transition:none}}
-</style>
+<link rel="stylesheet" href="/assets/site.css?v=50f6a677">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -174,10 +60,12 @@ footer h4{color:#fff;font-size:15px;margin:0 0 10px}footer a{color:#d6d3ea;text-
   <nav class="nav" id="nav" aria-label="Main">
    <a href="#work">Work</a><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#care">Care plans</a><a href="#process">How it works</a><a href="#faq">Questions</a><a href="#contact">Contact</a>
   </nav>
+  <div class="region" aria-label="Choose your region"><a href="/" aria-current="page">India · ₹</a><a href="/international/" hreflang="en">International · $</a></div>
   <a class="btn btn-wa" href="https://wa.me/919365489154?text=Hi%2C%20I%20want%20a%20website%20for%20my%20business" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>WhatsApp</a>
   <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><svg width="24" height="24"><use href="#i-menu"/></svg></button>
  </div>
 </header>
+<div class="geo" id="geo" data-show="outside" hidden><div class="wrap">Outside India? <a href="/international/">See international prices in USD →</a><button class="geo-x" type="button" aria-label="Close">×</button></div></div>
 
 <main id="top">
  <section class="hero">
@@ -359,20 +247,20 @@ footer h4{color:#fff;font-size:15px;margin:0 0 10px}footer a{color:#d6d3ea;text-
      <a class="way" href="mailto:hello@alienweb.in?subject=Website%20for%20my%20business"><svg><use href="#i-mail"/></svg><div><b>Email</b><small>hello@alienweb.in</small></div></a>
     </div>
    </div>
-   <form class="card" id="quote" novalidate toolname="request_website_quote" tooldescription="Ask AlienWeb (Sayed Aminul) for a website price. Sends the enquiry to WhatsApp with the name, business, type of business, what is needed and the city.">
+   <form class="card" id="quote" novalidate data-wa="919365489154" data-email="hello@alienweb.in" data-subject="Website for my business" data-intro="Hi, I want a website." toolname="request_website_quote" tooldescription="Ask AlienWeb (Sayed Aminul) for a website price. Sends the enquiry to WhatsApp with the name, business, type of business, what is needed and the city.">
     <h3>Get a quote on WhatsApp</h3>
     <p class="sub">Fill this in and press send: WhatsApp opens with your message ready. Nothing is stored on this site.</p>
     <div class="two">
-     <label>Your name<input name="name" autocomplete="name" required placeholder="e.g. Rahul Das"></label>
-     <label>Business name<input name="biz" autocomplete="organization" placeholder="e.g. Das Travels"></label>
+     <label>Your name<input name="name" autocomplete="name" required placeholder="e.g. Rahul Das" data-q="Name"></label>
+     <label>Business name<input name="biz" autocomplete="organization" placeholder="e.g. Das Travels" data-q="Business"></label>
     </div>
     <div class="two">
-     <label>Type of business<select name="type"><option>Tour &amp; travel</option><option>Clinic or doctor</option><option>Shop or food brand</option><option>Restaurant or café</option><option>Gym or studio</option><option>Coaching or training</option><option>Other</option></select></label>
-     <label>What do you need?<select name="need"><option>Full business site (₹15,000)</option><option>One-page site (₹8,000)</option><option>Online order cart</option><option>Google &amp; search setup</option><option>Care plan for my current site</option><option>Fix or redesign my current site</option><option>Not sure yet</option></select></label>
+     <label>Type of business<select name="type" data-q="Type"><option>Tour &amp; travel</option><option>Clinic or doctor</option><option>Shop or food brand</option><option>Restaurant or café</option><option>Gym or studio</option><option>Coaching or training</option><option>Other</option></select></label>
+     <label>What do you need?<select name="need" data-q="I need"><option>Full business site (₹15,000)</option><option>One-page site (₹8,000)</option><option>Online order cart</option><option>Google &amp; search setup</option><option>Care plan for my current site</option><option>Fix or redesign my current site</option><option>Not sure yet</option></select></label>
     </div>
-    <label>City<input name="city" autocomplete="address-level2" placeholder="e.g. Guwahati"></label>
-    <label>Anything else? <span style="font-weight:500;color:var(--muted)">(optional)</span><textarea name="msg" rows="3" placeholder="What you sell, your current website or Facebook page, when you need it…"></textarea></label>
-    <button class="btn btn-wa" type="submit"><svg><use href="#wa"/></svg>Send on WhatsApp</button>
+    <label>City<input name="city" autocomplete="address-level2" placeholder="e.g. Guwahati" data-q="City"></label>
+    <label>Anything else? <span style="font-weight:500;color:var(--muted)">(optional)</span><textarea name="msg" rows="3" data-q="Details" placeholder="What you sell, your current website or Facebook page, when you need it…"></textarea></label>
+    <button class="btn btn-wa" type="submit" data-send="wa"><svg><use href="#wa"/></svg>Send on WhatsApp</button>
     <p class="fine">I usually reply the same day with a price and what's included.</p>
    </form>
   </div>
@@ -383,37 +271,14 @@ footer h4{color:#fff;font-size:15px;margin:0 0 10px}footer a{color:#d6d3ea;text-
  <div class="wrap">
   <div><img src="/assets/logo-white.png" alt="AlienWeb" width="89" height="40" style="height:40px;width:auto;margin-bottom:12px"><p style="margin:0;max-width:380px">Sayed Aminul · AlienWeb. Building websites for Indian small businesses that turn visitors into WhatsApp enquiries.</p></div>
   <div><h4>Contact</h4><ul><li><a href="https://wa.me/919365489154" target="_blank" rel="noopener">WhatsApp +91 93654 89154</a></li><li><a href="tel:+919365489154">Call +91 93654 89154</a></li><li><a href="mailto:hello@alienweb.in">hello@alienweb.in</a></li></ul></div>
-  <div><h4>More from AlienWeb</h4><ul><li><a href="https://alienweb.in/">120 free online tools</a></li><li><a href="https://alienweb.in/custom-calculators">Custom calculators</a></li><li><a href="https://computer.alienweb.in/">Computer courses</a></li></ul></div>
+  <div><h4>More from AlienWeb</h4><ul><li><a href="https://alienweb.in/">120 free online tools</a></li><li><a href="https://alienweb.in/custom-calculators">Custom calculators</a></li><li><a href="https://computer.alienweb.in/">Computer courses</a></li><li><a href="/international/">International clients (USD)</a></li></ul></div>
  </div>
  <div class="wrap copy">© <span id="yr">2026</span> AlienWeb — Sayed Aminul</div>
 </footer>
 
 <a class="fab" href="https://wa.me/919365489154?text=Hi%2C%20I%20want%20a%20website%20for%20my%20business" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg><use href="#wa"/></svg></a>
 
-<script>
-(function () {
-  var nav = document.getElementById('nav'), btn = document.querySelector('.menu-btn');
-  btn.addEventListener('click', function () { var o = nav.classList.toggle('open'); btn.setAttribute('aria-expanded', String(o)); });
-  nav.addEventListener('click', function (e) { if (e.target.tagName === 'A') { nav.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); } });
-  document.getElementById('yr').textContent = new Date().getFullYear();
-  // enquiry form → WhatsApp message
-  document.getElementById('quote').addEventListener('submit', function (e) {
-    e.preventDefault(); var f = e.target, v = function (n) { return (f.elements[n].value || '').trim(); };
-    if (!v('name')) { f.elements.name.focus(); f.elements.name.setAttribute('aria-invalid', 'true'); return; }
-    var lines = ['Hi, I want a website.', 'Name: ' + v('name')];
-    if (v('biz')) lines.push('Business: ' + v('biz'));
-    lines.push('Type: ' + v('type'), 'I need: ' + v('need'));
-    if (v('city')) lines.push('City: ' + v('city'));
-    if (v('msg')) lines.push('Details: ' + v('msg'));
-    window.open('https://wa.me/919365489154?text=' + encodeURIComponent(lines.join('\n')), '_blank', 'noopener');
-  });
-  // gentle fade-in as sections scroll into view
-  var els = document.querySelectorAll('.reveal');
-  if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) { els.forEach(function (el) { el.classList.add('in'); }); return; }
-  var io = new IntersectionObserver(function (es) { es.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }); }, { rootMargin: '0px 0px -8% 0px' });
-  els.forEach(function (el) { io.observe(el); });
-})();
-</script>
+<script src="/assets/site.js?v=f8e60614" defer></script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"I already have a Facebook page. Why do I need a website?","acceptedAnswer":{"@type":"Answer","text":"Facebook shows your business to people who already follow you. A website shows up when someone searches for what you sell and has never heard of you. Most clients keep both."}},
