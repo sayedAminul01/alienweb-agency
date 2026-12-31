@@ -36,7 +36,7 @@ AlienWeb Agency is a private service provider, not a government office. Udyam an
 ## Work (live sites)
 - [7 Sisters Tour](https://7sisterstour.com): tour operator in Assam, package pages and a multi-step booking form that opens WhatsApp
 - [Zane Medicos & Dental Clinic](https://zanemedicos.alienweb.in): clinic in Kayakuchi, Barpeta, treatments and WhatsApp appointments with prescription upload
-- [Salma Enterprise](https://salmaenterpri.pages.dev): Assam chilly powder brand, order cart without a payment gateway
+- [Salma Enterprise](https://salmaenterprise.com/): Assam chilly powder brand, order cart without a payment gateway
 - [Sabina Tours](https://sayedaminul01.github.io/sabinaTours/): Goa tour operator, six services with one enquiry route
 - [AlienWeb tools](https://alienweb.in): 120 free browser-based tools, built and run by AlienWeb
 - [AlienWeb computer courses](https://computer.alienweb.in): course listings and a blog
