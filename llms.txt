@@ -24,13 +24,13 @@ AlienWeb Agency is a private service provider, not a government office. Udyam an
 - Packages: Business Start ₹2,999, Online Seller ₹5,999, Online Business ₹10,999, Complete ₹21,999
 - Seller management: ₹2,999 a month (₹3,999)
 
-## International prices (USD)
-- One-page website: $249
-- Business website (5–6 pages with booking or enquiry forms): $499
+## International prices (USD, launch offer valid until 31 March 2027)
+- One-page website: $199, live in 3 days ($249 from 1 April 2027)
+- Business website (5–6 pages with booking or enquiry forms): $399, live in 5 days ($499 from 1 April 2027)
 - Domain connection: $49 (domain billed at cost)
 - Google Business Profile and local SEO setup: $79
 - Hosting on Cloudflare's global network: no monthly fee for most sites
-- Care plans: Basic $29, Business $59 or Growth $149 a month ($290, $590 or $1,490 a year)
+- Care plans: Basic $19, Business $49 or Growth $99 a month ($190, $490 or $990 a year); $29, $59 and $149 a month from 1 April 2027
 - Payment: 50% to start, 50% at launch, by PayPal or international bank transfer
 
 ## Work (live sites)
