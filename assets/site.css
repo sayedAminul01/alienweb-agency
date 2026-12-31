@@ -153,3 +153,4 @@ footer .wrap.copy{display:block}
 @media (max-width:640px){.gb{flex-wrap:wrap}.gb strong{margin-left:68px}.pl-r{flex-direction:column;gap:6px}.pl-p{text-align:left}}
 .plan ul{align-content:start}
 @media (max-width:640px){.checklist{padding:18px}.checklist .ch-h b{font-size:18px}.checklist li{font-size:14.5px;padding:10px 12px}}
+.demo-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}

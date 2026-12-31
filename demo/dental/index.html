@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maple Dental Studio — Dentist in Toronto (demo website by AlienWeb)</title>
+<meta name="description" content="A demo dental clinic website by AlienWeb: services, new patient information and an online appointment request that arrives by email and WhatsApp. Maple Dental Studio is not a real clinic.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Dental clinic website demo — online appointment requests">
+<meta property="og:image" content="https://agency.alienweb.in/demo/dental/img/hero.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230e7c86'/%3E%3Ctext x='32' y='44' font-size='32' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero.webp" type="image/webp">
+<style>
+:root{--ink:#0f2a33;--muted:#58707a;--line:#dfeaec;--teal:#0e7c86;--teal2:#0a5f67;--mint:#e9f6f5;--sun:#f4b740;--r:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;font:16.5px/1.6 'Plus Jakarta Sans',system-ui,sans-serif;color:var(--ink);background:#fff}
+img{max-width:100%;height:auto;display:block}a{color:var(--teal)}h1,h2,h3{line-height:1.15;margin:0;letter-spacing:-.02em}
+.wrap{width:min(1120px,100% - 36px);margin-inline:auto}
+.demo{background:#1d1530;color:#e9e4ff;font-size:14px;text-align:center;padding:9px 14px}.demo a{color:#fff;font-weight:700}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:18px;min-height:68px}.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:800;font-size:19px}
+.brand{white-space:nowrap}@media (max-width:480px){.brand{font-size:16.5px;gap:8px}.brand i{width:34px;height:34px}header .full{display:none}}
+.brand i{display:grid;place-items:center;width:38px;height:38px;border-radius:11px;background:var(--teal);color:#fff}
+nav{display:flex;gap:4px;margin-left:auto}nav a{text-decoration:none;color:var(--ink);font-weight:600;font-size:15px;padding:8px 12px;border-radius:10px}nav a:hover{background:var(--mint)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border-radius:12px;font:700 16px 'Plus Jakarta Sans',sans-serif;border:0;cursor:pointer;text-decoration:none}
+.btn-teal{background:var(--teal);color:#fff}.btn-teal:hover{background:var(--teal2)}.btn-soft{background:var(--mint);color:var(--teal2)}
+@media (max-width:820px){nav{display:none}header .btn{margin-left:auto;min-height:42px;padding:0 16px;font-size:15px}}
+.hero{background:linear-gradient(180deg,var(--mint),#fff);padding:56px 0 40px}.hero .wrap{display:grid;gap:36px;grid-template-columns:1fr 1fr;align-items:center}@media (max-width:860px){.hero .wrap{grid-template-columns:1fr}}
+.eb{display:inline-block;background:#fff;border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:13.5px;font-weight:700;color:var(--teal2)}
+.hero h1{font-size:clamp(34px,5vw,56px);margin:16px 0 14px}.hero h1 em{font-style:normal;color:var(--teal)}.hero p{color:var(--muted);font-size:18px;margin:0 0 24px;max-width:540px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}.hero .pic{position:relative}.hero .pic img{border-radius:24px;aspect-ratio:16/11;object-fit:cover;width:100%;box-shadow:0 30px 60px -30px rgba(15,42,51,.45)}
+.badge{position:absolute;left:-14px;bottom:18px;background:#fff;border-radius:16px;padding:12px 16px;box-shadow:0 18px 40px -18px rgba(15,42,51,.45);display:flex;gap:10px;align-items:center;font-weight:700;font-size:14.5px}.badge span{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--sun);color:#3d2a00}
+@media (max-width:860px){.badge{left:10px}}
+.strip{border-block:1px solid var(--line);background:#fff}.strip ul{list-style:none;margin:0 auto;padding:16px 0;display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}.strip li{display:flex;gap:10px;align-items:center;font-weight:600;font-size:15px}.strip li svg{color:var(--teal)}
+section{padding:72px 0}.sec-h{margin-bottom:28px;max-width:640px}.sec-h span{color:var(--teal);font-weight:800;font-size:13px;letter-spacing:.12em;text-transform:uppercase}.sec-h h2{font-size:clamp(28px,4vw,42px);margin-top:6px}.sec-h p{color:var(--muted);margin:10px 0 0}
+.svcs{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}.svc{border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:#fff;display:flex;flex-direction:column}
+.svc img{aspect-ratio:16/9;object-fit:cover;width:100%}.svc .ic{display:grid;place-items:center;height:110px;background:var(--mint);color:var(--teal)}.svc .ic svg{width:46px;height:46px}
+.svc-b{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}.svc h3{font-size:20px}.svc p{color:var(--muted);font-size:15px;margin:8px 0 14px;flex:1}.link{font-weight:700;text-decoration:none}
+.np{background:var(--mint)}.np .wrap{display:grid;gap:32px;grid-template-columns:1fr 1fr;align-items:center}@media (max-width:860px){.np .wrap{grid-template-columns:1fr}}.np img{border-radius:var(--r);aspect-ratio:10/7;object-fit:cover;width:100%}
+.checks{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:10px}.checks li{display:flex;gap:10px;align-items:flex-start;font-weight:500}.checks svg{flex:none;margin-top:3px;color:var(--teal)}
+.book .wrap{display:grid;gap:28px;grid-template-columns:1fr 1.1fr;align-items:start}@media (max-width:860px){.book .wrap{grid-template-columns:1fr}}
+form.card{border:1px solid var(--line);border-radius:var(--r);padding:24px;display:grid;gap:12px;box-shadow:0 20px 50px -30px rgba(15,42,51,.35)}
+label{display:grid;gap:5px;font-weight:600;font-size:14px}input,select,textarea{font:inherit;font-size:15.5px;padding:11px 12px;border:1px solid #cfdfe2;border-radius:10px;background:#fff;color:var(--ink);width:100%}
+.two{display:grid;gap:10px;grid-template-columns:1fr 1fr}@media (max-width:480px){.two{grid-template-columns:1fr}}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.seg label{display:flex;align-items:center;justify-content:center;border:1px solid #cfdfe2;border-radius:10px;padding:10px 6px;cursor:pointer;font-size:14px}.seg input{position:absolute;opacity:0;width:1px}.seg label:has(input:checked){border-color:var(--teal);background:var(--mint);color:var(--teal2)}
+.hours{border:1px solid var(--line);border-radius:var(--r);padding:22px}table{width:100%;border-collapse:collapse;font-size:15px}td{padding:7px 0;border-bottom:1px dashed var(--line)}td:last-child{text-align:right;font-weight:600}
+.faq{display:grid;gap:10px;max-width:820px}details{border:1px solid var(--line);border-radius:14px;padding:16px 18px}summary{font-weight:700;cursor:pointer}details p{color:var(--muted);margin:10px 0 0}
+footer{background:var(--ink);color:#c8d7db;padding:34px 0;font-size:14.5px}footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between}footer a{color:#fff}
+dialog{border:0;border-radius:18px;padding:0;width:min(470px,100% - 28px);box-shadow:0 30px 60px -20px rgba(0,0,0,.5)}dialog::backdrop{background:rgba(15,42,51,.5)}
+.pv{padding:22px}.pv h3{font-size:22px}.pv .sub{color:var(--muted);font-size:14.5px;margin:6px 0 14px}.mail{border:1px solid var(--line);border-radius:12px;overflow:hidden}.mail div{background:#f5f9fa;padding:10px 14px;font-size:13.5px;color:var(--muted);border-bottom:1px solid var(--line)}.mail pre{margin:0;padding:12px 14px;white-space:pre-wrap;font:14.5px/1.55 'Plus Jakarta Sans',sans-serif;color:var(--ink);max-height:42vh;overflow:auto}
+.pv .note{font-size:13.5px;color:var(--muted);margin:12px 0 14px}.pv .row{display:flex;gap:10px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<div class="demo">Demo website by AlienWeb · Maple Dental Studio is not a real clinic · <a href="https://agency.alienweb.in/international/">Get a site like this →</a></div>
+<header><div class="wrap"><a class="brand" href="#top"><i><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5.5C10.5 4 8.6 3.3 7 3.6 4.4 4.1 3.3 7 4 10c.5 2.1 1 3.6 1.3 6 .3 2.6 1 5 2.4 5 1.5 0 1.6-2.4 2-4.2.3-1.3.8-2.3 2.3-2.3s2 1 2.3 2.3c.4 1.8.5 4.2 2 4.2 1.4 0 2.1-2.4 2.4-5 .3-2.4.8-3.9 1.3-6 .7-3-.4-5.9-3-6.4-1.6-.3-3.5.4-5 1.9z"/></svg></i>Maple Dental Studio</a><nav aria-label="Main"><a href="#services">Services</a><a href="#new">New patients</a><a href="#book">Book</a><a href="#faq">FAQ</a></nav><a class="btn btn-teal" href="#book">Book<span class="full">&nbsp;appointment</span></a></div></header>
+<main id="top">
+<section class="hero"><div class="wrap">
+ <div><span class="eb">New patients welcome · Downtown Toronto</span>
+  <h1>Gentle, modern dentistry <em>for the whole family</em></h1>
+  <p>Checkups, whitening, clear aligners and same-day emergency care. Request an appointment online in under a minute, and we confirm the same day.</p>
+  <div class="cta"><a class="btn btn-teal" href="#book">Request an appointment</a><a class="btn btn-soft" href="#services">Our services</a></div></div>
+ <div class="pic"><img src="img/hero.webp" alt="Bright, modern dental treatment room" width="1600" height="1000" fetchpriority="high"><div class="badge"><span>★</span>Evening &amp; Saturday hours</div></div>
+</div></section>
+<div class="strip"><ul class="wrap"><li><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Open 6 days a week</li><li><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Direct billing to most insurers</li><li><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Same-day emergency visits</li><li><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Online appointment requests</li></ul></div>
+<section id="services"><div class="wrap">
+ <div class="sec-h"><span>Services</span><h2>Care for every smile</h2><p>From routine cleanings to straighter teeth. Tap a service to book it.</p></div>
+ <div class="svcs"><article class="svc"><img src="img/checkup.webp" alt="Checkup & cleaning" width="640" height="440" loading="lazy"><div class="svc-b"><h3>Checkup & cleaning</h3><p>Exam, scale and polish, and X-rays when needed. Every 6 months keeps problems small.</p><a href="#book" class="link" data-svc="Checkup & cleaning">Book checkup & cleaning →</a></div></article><article class="svc"><div class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5.5C10.5 4 8.6 3.3 7 3.6 4.4 4.1 3.3 7 4 10c.5 2.1 1 3.6 1.3 6 .3 2.6 1 5 2.4 5 1.5 0 1.6-2.4 2-4.2.3-1.3.8-2.3 2.3-2.3s2 1 2.3 2.3c.4 1.8.5 4.2 2 4.2 1.4 0 2.1-2.4 2.4-5 .3-2.4.8-3.9 1.3-6 .7-3-.4-5.9-3-6.4-1.6-.3-3.5.4-5 1.9z"/></svg></div><div class="svc-b"><h3>Teeth whitening</h3><p>In-clinic whitening or a take-home kit, with a shade check before and after.</p><a href="#book" class="link" data-svc="Teeth whitening">Book teeth whitening →</a></div></article><article class="svc"><img src="img/aligners.webp" alt="Clear aligners" width="640" height="440" loading="lazy"><div class="svc-b"><h3>Clear aligners</h3><p>Straighten teeth with near-invisible aligners, planned with a 3D scan.</p><a href="#book" class="link" data-svc="Clear aligners">Book clear aligners →</a></div></article><article class="svc"><div class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5.5C10.5 4 8.6 3.3 7 3.6 4.4 4.1 3.3 7 4 10c.5 2.1 1 3.6 1.3 6 .3 2.6 1 5 2.4 5 1.5 0 1.6-2.4 2-4.2.3-1.3.8-2.3 2.3-2.3s2 1 2.3 2.3c.4 1.8.5 4.2 2 4.2 1.4 0 2.1-2.4 2.4-5 .3-2.4.8-3.9 1.3-6 .7-3-.4-5.9-3-6.4-1.6-.3-3.5.4-5 1.9z"/></svg></div><div class="svc-b"><h3>Fillings & crowns</h3><p>Tooth-coloured fillings and same-week crowns for cracked or worn teeth.</p><a href="#book" class="link" data-svc="Fillings & crowns">Book fillings & crowns →</a></div></article><article class="svc"><img src="img/xray.webp" alt="Emergency care" width="640" height="440" loading="lazy"><div class="svc-b"><h3>Emergency care</h3><p>Toothache, a broken tooth or swelling? Same-day appointments when you need them.</p><a href="#book" class="link" data-svc="Emergency care">Book emergency care →</a></div></article><article class="svc"><div class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5.5C10.5 4 8.6 3.3 7 3.6 4.4 4.1 3.3 7 4 10c.5 2.1 1 3.6 1.3 6 .3 2.6 1 5 2.4 5 1.5 0 1.6-2.4 2-4.2.3-1.3.8-2.3 2.3-2.3s2 1 2.3 2.3c.4 1.8.5 4.2 2 4.2 1.4 0 2.1-2.4 2.4-5 .3-2.4.8-3.9 1.3-6 .7-3-.4-5.9-3-6.4-1.6-.3-3.5.4-5 1.9z"/></svg></div><div class="svc-b"><h3>Kids' dentistry</h3><p>Gentle first visits, sealants and fluoride, with a calm room for little ones.</p><a href="#book" class="link" data-svc="Kids' dentistry">Book kids' dentistry →</a></div></article></div>
+</div></section>
+<section class="np" id="new"><div class="wrap">
+ <img src="img/chair.webp" alt="Dental chair in a calm treatment room" width="800" height="560" loading="lazy">
+ <div><div class="sec-h" style="margin:0"><span>New patients</span><h2>Your first visit, made easy</h2><p>Your first appointment takes about 60 minutes: a full exam, X-rays if needed, a cleaning and a clear plan with costs explained before any treatment.</p></div>
+ <ul class="checks"><li><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Bring photo ID and your insurance card</li><li><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Bring a list of any medicines you take</li><li><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Arrive 10 minutes early to fill in a short form</li><li><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Nervous? Tell us when you book and we will take it slowly</li></ul></div>
+</div></section>
+<section class="book" id="book"><div class="wrap">
+ <div><div class="sec-h"><span>Book</span><h2>Request an appointment</h2><p>Choose a service and a time that suits you. We reply the same day to confirm.</p></div>
+  <div class="hours"><h3 style="font-size:20px;margin-bottom:8px">Opening hours</h3><table><tr><td>Mon – Thu</td><td>8:00am – 8:00pm</td></tr><tr><td>Friday</td><td>8:00am – 5:00pm</td></tr><tr><td>Saturday</td><td>9:00am – 3:00pm</td></tr><tr><td>Sunday</td><td>Closed</td></tr></table>
+  <p style="color:var(--muted);font-size:14.5px;margin:12px 0 0">100 Sample Avenue, Toronto (demo address)</p></div></div>
+ <form class="card" id="bookForm">
+  <label>Service<select name="svc"><option>Checkup & cleaning</option><option>Teeth whitening</option><option>Clear aligners</option><option>Fillings & crowns</option><option>Emergency care</option><option>Kids' dentistry</option></select></label>
+  <div><div style="font-weight:600;font-size:14px;margin-bottom:5px">Are you a new patient?</div><div class="seg"><label><input type="radio" name="np" value="New patient" checked>New</label><label><input type="radio" name="np" value="Existing patient">Existing</label><label><input type="radio" name="np" value="Emergency">Emergency</label></div></div>
+  <div class="two"><label>Preferred date<input type="date" name="date" required></label><label>Time of day<select name="slot"><option>Morning (8–12)</option><option>Afternoon (12–5)</option><option>Evening (5–8)</option></select></label></div>
+  <div class="two"><label>Full name<input name="name" required autocomplete="name"></label><label>Phone<input name="phone" type="tel" required autocomplete="tel"></label></div>
+  <label>Email<input name="email" type="email" required autocomplete="email"></label>
+  <label>Anything we should know? <textarea name="note" rows="2" placeholder="Pain, insurance provider, a time that works best…"></textarea></label>
+  <button class="btn btn-teal" type="submit">Send request</button>
+ </form>
+</div></section>
+<section id="faq" style="padding-top:10px"><div class="wrap"><div class="sec-h"><span>FAQ</span><h2>Common questions</h2></div><div class="faq"><details><summary>Do you take my insurance?</summary><p>We bill most insurance plans directly, so you only pay your share on the day. Bring your insurance card to your first visit.</p></details><details><summary>Are you accepting new patients?</summary><p>Yes. Book online or call, and we will find a time that suits you, including evenings and Saturdays.</p></details><details><summary>I am nervous about the dentist. Can you help?</summary><p>Tell us when you book. We explain each step before we start, go at your pace, and you can stop at any time.</p></details><details><summary>What if I have a dental emergency?</summary><p>Call us as early as you can. We keep time free every day for emergencies like toothache, swelling or a broken tooth.</p></details></div></div></section>
+</main>
+<footer><div class="wrap"><span>© Maple Dental Studio (demo) — not a real clinic</span><span>Website by <a href="https://agency.alienweb.in/international/">AlienWeb</a> · fast sites with online booking</span></div></footer>
+<dialog id="pv"><div class="pv"><h3>Request ready to send</h3><p class="sub">This is what arrives in the clinic's inbox (and on WhatsApp, if they like):</p>
+ <div class="mail"><div id="pvSubj"></div><pre id="pvText"></pre></div>
+ <p class="note"><b>Nothing was sent</b> — this is a demo site by AlienWeb. Your real site would send this to your email or WhatsApp.</p>
+ <div class="row"><a class="btn btn-teal" href="https://agency.alienweb.in/international/#contact">Get this for my clinic</a><button class="btn btn-soft" type="button" id="pvClose">Close</button></div></div></dialog>
+<script>
+(function(){
+ var f=document.getElementById('bookForm'), d=new Date(); d.setDate(d.getDate()+1); f.date.min=new Date().toISOString().slice(0,10); f.date.value=d.toISOString().slice(0,10);
+ document.querySelectorAll('[data-svc]').forEach(function(a){a.addEventListener('click',function(){var v=a.getAttribute('data-svc').replace('&amp;','&');for(var i=0;i<f.svc.options.length;i++)if(f.svc.options[i].text===v)f.svc.selectedIndex=i;if(v==='Emergency care')f.np.value='Emergency'})});
+ f.addEventListener('submit',function(e){e.preventDefault();var dt=new Date(f.date.value+'T12:00');
+  var L=['Service: '+f.svc.value,'Patient: '+f.np.value,'Preferred: '+dt.toLocaleDateString('en-CA',{weekday:'long',month:'long',day:'numeric'})+', '+f.slot.value,'','Name: '+f.name.value,'Phone: '+f.phone.value,'Email: '+f.email.value];
+  if(f.note.value.trim())L.push('Note: '+f.note.value.trim());
+  document.getElementById('pvSubj').textContent='Subject: Appointment request — '+f.svc.value+' — '+f.name.value;
+  document.getElementById('pvText').textContent=L.join('\n');document.getElementById('pv').showModal()});
+ document.getElementById('pvClose').onclick=function(){document.getElementById('pv').close()};
+})();
+</script>
+</body>
+</html>
