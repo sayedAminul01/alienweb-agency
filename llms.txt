@@ -1,6 +1,6 @@
 # AlienWeb Agency
 
-> AlienWeb, run by Sayed Aminul, builds fast, mobile-first websites for small businesses in India and worldwide: clinics, tour operators, restaurants, food brands, shops and service businesses. Each site sends booking and order enquiries straight to the owner's WhatsApp or email. Fixed prices, live in about a week.
+> AlienWeb, run by Sayed Aminul, builds fast, mobile-first websites for businesses in India and worldwide: clinics, tour operators, restaurants, food brands, shops and service businesses. Each site sends booking and order enquiries straight to the owner's WhatsApp or email. Fixed prices, live in about a week.
 
 - [India (₹ prices)](https://agency.alienweb.in/)
 - [International clients (USD prices)](https://agency.alienweb.in/international/)
